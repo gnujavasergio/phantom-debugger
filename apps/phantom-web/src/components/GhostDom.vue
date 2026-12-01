@@ -3,6 +3,7 @@ import { computed } from 'vue';
 import { store } from '../store';
 import { latestIssuedQuery, roleOf, shortList, stepForEvent } from '../lib/model';
 import type { GhostRun, GhostStep } from '../lib/types';
+import { t } from '../i18n';
 
 const c = computed(() => store.state.current!.file);
 const runs = computed(() => c.value.ghost.runs);
@@ -14,7 +15,8 @@ const expectedOf = (r: GhostRun): string => latestIssuedQuery(c.value, r.runId) 
 const stepOf = (r: GhostRun | undefined, lr: string | null): GhostStep | undefined => r?.steps.find((s) => s.logicalRequest === lr);
 const order = computed(() => [...new Set(baseRun.value.steps.map((s) => s.logicalRequest))]);
 const sameResults = (a?: GhostStep, b?: GhostStep) => !!a && !!b && a.after.term === b.after.term && a.after.itemIds.join('|') === b.after.itemIds.join('|');
-const diffText = (a?: GhostStep, b?: GhostStep): string[] => { if (!a || !b) return ['sin paso comparable']; const d: string[] = []; if (a.applied !== b.applied) d.push(`respuesta ${a.applied ? 'aplicada' : 'descartada'} frente a ${b.applied ? 'aplicada' : 'descartada'}`); if (a.after.term !== b.after.term) d.push(`consulta visible «${a.after.term}» frente a «${b.after.term}»`); if (a.after.itemIds.join('|') !== b.after.itemIds.join('|')) d.push(`resultados [${a.after.itemIds.join(', ')}] frente a [${b.after.itemIds.join(', ')}]`); if (a.guard !== b.guard) d.push(`guard ${a.guard ?? '—'} frente a ${b.guard ?? '—'}`); return d; };
+const appliedWord = (x: boolean): string => (x ? t('ghost.diff.appliedWord') : t('ghost.diff.discardedWord'));
+const diffText = (a?: GhostStep, b?: GhostStep): string[] => { if (!a || !b) return [t('ghost.diff.noStep')]; const d: string[] = []; if (a.applied !== b.applied) d.push(t('ghost.diff.applied', { a: appliedWord(a.applied), b: appliedWord(b.applied) })); if (a.after.term !== b.after.term) d.push(t('ghost.diff.term', { a: String(a.after.term), b: String(b.after.term) })); if (a.after.itemIds.join('|') !== b.after.itemIds.join('|')) d.push(t('ghost.diff.items', { a: a.after.itemIds.join(', '), b: b.after.itemIds.join(', ') })); if (a.guard !== b.guard) d.push(t('ghost.diff.guard', { a: a.guard ?? '—', b: b.guard ?? '—' })); return d; };
 const select = (s: GhostStep) => { store.select(s.eventId); store.setView('rift'); };
 const finalCorrect = (r: GhostRun) => r.final.term === expectedOf(r);
 </script>
@@ -23,32 +25,32 @@ const finalCorrect = (r: GhostRun) => r.final.term === expectedOf(r);
   <section class="view" aria-labelledby="ghost-title">
     <header class="view-head">
       <h2 id="ghost-title"><span class="glyph" aria-hidden="true">👻</span> Ghost DOM Diff</h2>
-      <p class="lede">El estado visible de SearchRace antes y después de cada StateCommit. Muestra qué consulta estaba activa, qué respuesta se aplicó o se descartó y en qué se separan las ejecuciones. Es una comparación del estado de este escenario (consulta e identificadores de resultados), no un comparador universal de DOM.</p>
+      <p class="lede">{{ t('ghost.lede') }}</p>
     </header>
-    <div class="controls"><label for="cmp">Comparar {{ baseRun.role }} con</label>
+    <div class="controls"><label for="cmp">{{ t('ghost.compare', { role: baseRun.role }) }}</label>
       <select id="cmp" :value="other?.runId" @change="store.setCompare(($event.target as HTMLSelectElement).value)"><option v-for="r in otherOptions" :key="r.runId" :value="r.runId">{{ r.role }}</option></select>
-      <p class="note">Consulta más reciente emitida en {{ baseRun.role }}: <strong data-testid="expected-query">«{{ expectedOf(baseRun) }}»</strong><template v-if="other"> · en {{ other.role }}: <strong data-testid="expected-query-other">«{{ expectedOf(other) }}»</strong></template> (resultado esperado según INV-1, derivado de los eventos <code>request.issued</code> de cada ejecución).</p></div>
+      <p class="note">{{ t('ghost.latest', { role: baseRun.role }) }}<strong data-testid="expected-query">«{{ expectedOf(baseRun) }}»</strong><template v-if="other">{{ t('ghost.latestOther', { role: other.role }) }}<strong data-testid="expected-query-other">«{{ expectedOf(other) }}»</strong></template>{{ t('ghost.latestNote', { ev: 'request.issued' }) }}</p></div>
     <div class="ghost-grid" v-if="other">
       <template v-for="lr in order" :key="lr ?? 'x'">
         <div v-for="r in [baseRun, other]" :key="r.runId + lr" class="card step" :class="{ focused: focus && focus.step.eventId === stepOf(r, lr)?.eventId, bad: stepOf(r, lr)?.overwrite }" :data-testid="`step-${r.role}-${lr}`">
           <template v-if="stepOf(r, lr)">
-            <h3>{{ r.role }} · respuesta {{ stepOf(r, lr)!.label }} «{{ stepOf(r, lr)!.committedQuery }}»</h3>
-            <p class="badge" :class="stepOf(r, lr)!.applied ? 'b-ok' : 'b-dash'">{{ stepOf(r, lr)!.applied ? 'Respuesta aplicada' : 'Respuesta descartada' }} · {{ stepOf(r, lr)!.reason }} · guard {{ stepOf(r, lr)!.guard ?? '—' }}</p>
-            <p v-if="stepOf(r, lr)!.overwrite" class="badge b-bad" role="status">⚠ Sobrescritura incorrecta: una consulta anterior reemplazó a la más reciente</p>
-            <p v-else class="badge b-ok">Estado correcto tras este commit</p>
-            <dl class="kv"><dt>Consulta activa</dt><dd>«{{ stepOf(r, lr)!.activeQuery }}»</dd>
-              <dt>Antes</dt><dd>«{{ stepOf(r, lr)!.before.term ?? '—' }}» · [{{ shortList(stepOf(r, lr)!.before.itemIds) }}] · v{{ stepOf(r, lr)!.before.version }}</dd>
-              <dt>Después</dt><dd :class="{ changed: !sameResults(stepOf(r, lr), stepOf(r === baseRun ? other : baseRun, lr)) }">«{{ stepOf(r, lr)!.after.term ?? '—' }}» · [{{ shortList(stepOf(r, lr)!.after.itemIds) }}] · v{{ stepOf(r, lr)!.after.version }}</dd></dl>
-            <button type="button" class="btn small" @click="select(stepOf(r, lr)!)">Ver en Time Rift</button>
-          </template><p v-else class="note">Sin paso para esta solicitud.</p>
+            <h3>{{ t('ghost.stepTitle', { role: r.role, label: stepOf(r, lr)!.label ?? '', q: stepOf(r, lr)!.committedQuery ?? '' }) }}</h3>
+            <p class="badge" :class="stepOf(r, lr)!.applied ? 'b-ok' : 'b-dash'">{{ t('ghost.badge', { state: stepOf(r, lr)!.applied ? t('ghost.applied') : t('ghost.discarded'), reason: stepOf(r, lr)!.reason ?? '', guard: stepOf(r, lr)!.guard ?? '—' }) }}</p>
+            <p v-if="stepOf(r, lr)!.overwrite" class="badge b-bad" role="status">{{ t('ghost.overwrite') }}</p>
+            <p v-else class="badge b-ok">{{ t('ghost.correct') }}</p>
+            <dl class="kv"><dt>{{ t('ghost.active') }}</dt><dd>«{{ stepOf(r, lr)!.activeQuery }}»</dd>
+              <dt>{{ t('ghost.before') }}</dt><dd>«{{ stepOf(r, lr)!.before.term ?? '—' }}» · [{{ shortList(stepOf(r, lr)!.before.itemIds) }}] · v{{ stepOf(r, lr)!.before.version }}</dd>
+              <dt>{{ t('ghost.after') }}</dt><dd :class="{ changed: !sameResults(stepOf(r, lr), stepOf(r === baseRun ? other : baseRun, lr)) }">«{{ stepOf(r, lr)!.after.term ?? '—' }}» · [{{ shortList(stepOf(r, lr)!.after.itemIds) }}] · v{{ stepOf(r, lr)!.after.version }}</dd></dl>
+            <button type="button" class="btn small" @click="select(stepOf(r, lr)!)">{{ t('ghost.toRift') }}</button>
+          </template><p v-else class="note">{{ t('ghost.noStep') }}</p>
         </div>
-        <p class="diff" :data-testid="`diff-${lr}`"><strong>Diferencias en {{ stepOf(baseRun, lr)?.label }} «{{ stepOf(baseRun, lr)?.committedQuery }}»:</strong> {{ diffText(stepOf(baseRun, lr), stepOf(other, lr)).join('; ') || 'ninguna' }}</p>
+        <p class="diff" :data-testid="`diff-${lr}`"><strong>{{ t('ghost.diffTitle', { label: stepOf(baseRun, lr)?.label ?? '', q: stepOf(baseRun, lr)?.committedQuery ?? '' }) }}</strong> {{ diffText(stepOf(baseRun, lr), stepOf(other, lr)).join('; ') || t('ghost.diffNone') }}</p>
       </template>
     </div>
-    <section aria-labelledby="final-title" class="finals"><h3 id="final-title">Estado final del DOM (registrado por la evidencia)</h3>
+    <section aria-labelledby="final-title" class="finals"><h3 id="final-title">{{ t('ghost.final.title') }}</h3>
       <div class="finals-row"><article v-for="r in [baseRun, other]" :key="r?.runId" class="card" v-show="r"><template v-if="r"><h4>{{ r.role }}</h4>
-        <p class="badge" :class="finalCorrect(r) ? 'b-ok' : 'b-bad'" :data-testid="`final-${r.role}`">{{ finalCorrect(r) ? 'Coincide con la consulta más reciente' : '⚠ No coincide con la consulta más reciente («' + expectedOf(r) + '»)' }}</p>
-        <dl class="kv"><dt>Consulta</dt><dd>«{{ r.final.term }}»</dd><dt>Resultados</dt><dd>[{{ shortList(r.final.itemIds) }}]</dd><dt>commitSeq / renderSeq</dt><dd>{{ r.final.commitSeq }} / {{ r.final.renderSeq }}</dd><dt>Respuesta secundaria mostrada</dt><dd>{{ r.final.secondaryShown }}</dd></dl></template></article></div></section>
-    <p class="note">Ejecución de referencia de la selección: {{ focus ? roleOf(c, focus.run.runId) : 'ninguna' }}.</p>
+        <p class="badge" :class="finalCorrect(r) ? 'b-ok' : 'b-bad'" :data-testid="`final-${r.role}`">{{ finalCorrect(r) ? t('ghost.final.ok') : t('ghost.final.bad', { q: expectedOf(r) }) }}</p>
+        <dl class="kv"><dt>{{ t('ghost.final.query') }}</dt><dd>«{{ r.final.term }}»</dd><dt>{{ t('ghost.final.results') }}</dt><dd>[{{ shortList(r.final.itemIds) }}]</dd><dt>commitSeq / renderSeq</dt><dd>{{ r.final.commitSeq }} / {{ r.final.renderSeq }}</dd><dt>{{ t('ghost.final.secondary') }}</dt><dd>{{ r.final.secondaryShown }}</dd></dl></template></article></div></section>
+    <p class="note">{{ t('ghost.reference', { role: focus ? roleOf(c, focus.run.runId) : t('ghost.reference.none') }) }}</p>
   </section>
 </template>

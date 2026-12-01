@@ -2,6 +2,7 @@
 import { computed, nextTick, ref } from 'vue';
 import { LEFT, layoutTimeRift, NODE_H, NODE_W, neighbour, typeName, type TNode } from '../lib/layout';
 import type { ExpLayout } from '../experiment/adapter';
+import { t } from '../i18n';
 
 const props = defineProps<{ input: ExpLayout; selectedId: string | null }>(); const emit = defineEmits<{ (e: 'select', id: string): void }>();
 const L = computed(() => layoutTimeRift(props.input)); const svg = ref<SVGSVGElement | null>(null);
@@ -17,8 +18,8 @@ const path = (a: string, b: string, al: boolean) => { const p = pos(a); const q 
 
 <template>
   <div class="rift-scroll" data-testid="exp-timeline">
-    <svg ref="svg" class="rift" :viewBox="`0 0 ${L.width} ${L.height}`" role="group" aria-label="Línea temporal del experimento: un carril por solicitud y una banda por brazo">
-      <g v-for="b in L.bands" :key="b.runId" :class="['band', 'role-' + b.role.toLowerCase()]" role="group" :aria-label="`Brazo ${b.title}`">
+    <svg ref="svg" class="rift" :viewBox="`0 0 ${L.width} ${L.height}`" role="group" :aria-label="t('exp.tl.svg')">
+      <g v-for="b in L.bands" :key="b.runId" :class="['band', 'role-' + b.role.toLowerCase()]" role="group" :aria-label="t('exp.tl.band', { title: b.title })">
         <rect class="band-bg" x="0" :y="b.top" :width="L.width" :height="b.height" rx="8" /><text class="band-title" x="12" :y="b.top + 17">{{ b.title }}</text>
         <g v-for="ln in b.lanes" :key="ln.key"><line class="lane" :x1="LEFT - 10" :x2="L.width - 10" :y1="ln.y + NODE_H / 2" :y2="ln.y + NODE_H / 2" /><text class="lane-name" x="12" :y="ln.y + NODE_H / 2 + 4">{{ ln.name }}</text></g>
       </g>

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
-import { APP_SIGNATURE_WARNING } from '../lib/model';
+import { appSignatureWarning } from '../lib/model';
+import { t } from '../i18n';
 import { experiment } from '../experiment/store';
 
 const s = experiment.state; const fileInput = ref<HTMLInputElement | null>(null); const exported = ref(false);
@@ -11,30 +12,31 @@ function pick(e: Event) { const f = (e.target as HTMLInputElement).files?.[0]; i
 
 <template>
   <section class="card" aria-labelledby="xev-title" data-testid="exp-evidence">
-    <h3 id="xev-title">Evidencia del experimento</h3>
+    <h3 id="xev-title">{{ t('xev.title') }}</h3>
     <template v-if="rec">
       <p>
-        <span class="badge b-warn" data-testid="exp-trust">{{ s.source === 'imported' ? 'Evidencia externa importada · registro importado (externo): no se ejecutó en esta sesión' : 'Evidencia local nueva · generada en esta sesión' }}</span>
-        <span class="badge" :class="v?.ok ? 'b-ok' : 'b-bad'" data-testid="exp-validation">{{ v?.ok ? 'Validación semántica e integridad: correctas' : 'Validación: con problemas' }}</span>
-        <span class="badge" :class="rec.status === 'complete' ? 'b-ok' : 'b-dash'" data-testid="exp-complete">{{ rec.status === 'complete' ? 'Experimento completo' : 'Experimento incompleto: sin conclusión' }}</span>
+        <span class="badge b-warn" data-testid="exp-trust">{{ s.source === 'imported' ? t('xev.trust.imported') : t('xev.trust.local') }}</span>
+        <span class="badge" :class="v?.ok ? 'b-ok' : 'b-bad'" data-testid="exp-validation">{{ v?.ok ? t('xev.valid.ok') : t('xev.valid.bad') }}</span>
+        <span class="badge" :class="rec.status === 'complete' ? 'b-ok' : 'b-dash'" data-testid="exp-complete">{{ rec.status === 'complete' ? t('xev.complete') : t('xev.incomplete') }}</span>
       </p>
+      <p v-if="v && !v.ok" class="note">{{ t('diag.note') }}</p>
       <ul v-if="v && !v.ok" class="plain" data-testid="exp-problems"><li v-for="p in [...v.problems, ...v.integrityProblems].slice(0, 8)" :key="p" class="note">{{ p }}</li></ul>
       <dl class="kv" data-testid="exp-provenance">
-        <dt>Contrato</dt><dd><code>{{ rec.schema }}</code> · {{ rec.kind }}</dd><dt>Identificador</dt><dd><code>{{ rec.experimentId }}</code></dd>
-        <dt>Procedencia</dt><dd>{{ rec.provenance.origin }} · transporte {{ rec.provenance.transport }} (simulado: no es tráfico HTTP ni captura Playwright de G1)</dd>
-        <dt>Verificación G2</dt><dd>No procesado por el verificador de G2 ({{ String(rec.provenance.verifiedByG2) }}). Sin firma digital ({{ rec.provenance.signature }}).</dd>
-        <dt>Navegador</dt><dd>{{ rec.browser.userAgent }} · {{ rec.browser.language }} · {{ rec.browser.platform }}</dd>
-        <dt>SHA-256 del documento</dt><dd><code data-testid="exp-doc-sha">{{ rec.integrity.canonicalSha256 }}</code></dd>
+        <dt>{{ t('xev.contract') }}</dt><dd><code>{{ rec.schema }}</code> · {{ rec.kind }}</dd><dt>{{ t('xev.id') }}</dt><dd><code>{{ rec.experimentId }}</code></dd>
+        <dt>{{ t('xev.prov') }}</dt><dd>{{ t('xev.provText', { origin: rec.provenance.origin, transport: rec.provenance.transport }) }}</dd>
+        <dt>{{ t('xev.g2') }}</dt><dd>{{ t('xev.g2Text', { v: String(rec.provenance.verifiedByG2), sig: rec.provenance.signature }) }}</dd>
+        <dt>{{ t('xev.browser') }}</dt><dd>{{ rec.browser.userAgent }} · {{ rec.browser.language }} · {{ rec.browser.platform }}</dd>
+        <dt>{{ t('xev.docSha') }}</dt><dd><code data-testid="exp-doc-sha">{{ rec.integrity.canonicalSha256 }}</code></dd>
         <template v-for="(h, k) in rec.integrity.sections" :key="k"><dt>{{ k }}</dt><dd><code>{{ h }}</code></dd></template>
       </dl>
-      <p class="badge b-warn" data-testid="exp-not-signature">{{ APP_SIGNATURE_WARNING }}</p>
+      <p class="badge b-warn" data-testid="exp-not-signature">{{ appSignatureWarning() }}</p>
     </template>
-    <p v-else class="note">Todavía no hay registro. Ejecute al menos un brazo.</p>
+    <p v-else class="note">{{ t('xev.none') }}</p>
     <div class="actions">
-      <button type="button" class="btn" data-testid="export-record" :disabled="!canExport" @click="doExport">Exportar registro (JSON)</button>
-      <button type="button" class="btn" @click="fileInput?.click()">Cargar registro…</button>
-      <input ref="fileInput" class="sr-only" type="file" accept="application/json,.json" aria-label="Archivo de registro pd.experiment/1" data-testid="import-record" @change="pick" />
+      <button type="button" class="btn" data-testid="export-record" :disabled="!canExport" @click="doExport">{{ t('xev.export') }}</button>
+      <button type="button" class="btn" @click="fileInput?.click()">{{ t('xev.import') }}</button>
+      <input ref="fileInput" class="sr-only" type="file" accept="application/json,.json" :aria-label="t('xev.importAria')" data-testid="import-record" @change="pick" />
     </div>
-    <p v-if="exported" role="status" class="note" data-testid="export-status">Registro exportado. Es evidencia técnica local; no sustituye al Case Export completo (P0-J).</p>
+    <p v-if="exported" role="status" class="note" data-testid="export-status">{{ t('xev.exported') }}</p>
   </section>
 </template>

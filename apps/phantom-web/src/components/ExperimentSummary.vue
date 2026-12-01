@@ -2,29 +2,33 @@
 import { computed } from 'vue';
 import { store } from '../store';
 import { experiment } from '../experiment/store';
+import { t } from '../i18n';
+import { deriveArmResult } from '../experiment/comparison';
+import { presentStatements } from '../experiment/present';
 
 const s = experiment.state; const done = computed(() => experiment.complete.value && !!s.record); const r = computed(() => s.record);
+const st = computed(() => (s.record ? presentStatements(s.record, { OFF: s.arms.OFF ? deriveArmResult(s.arms.OFF) : null, ON: s.arms.ON ? deriveArmResult(s.arms.ON) : null }, s.record.comparison) : null));
 </script>
 
 <template>
   <section class="card" aria-labelledby="xsum-title" data-testid="exp-summary">
     <template v-if="experiment.sessionComplete.value && r">
-      <h4 id="xsum-title">Resultado experimental G4 (evidencia local nueva)</h4>
-      <p class="badge b-warn" data-testid="exp-summary-origin">Evidencia local de esta sesión: no tiene el nivel de confianza de los casos preparados</p>
-      <ul><li v-for="t in r.statements.experimentalResult" :key="t" data-testid="exp-summary-result">{{ t }}</li><li class="note">{{ r.statements.inference[0] }}</li></ul>
-      <p class="note">Contraste experimental con el guard como única variable (respuesta secundaria {{ r.scenario.secondary.status }} simulada y constante). Transporte simulado en el navegador; no verificado por G2.</p>
+      <h4 id="xsum-title">{{ t('xsum.session.title') }}</h4>
+      <p class="badge b-warn" data-testid="exp-summary-origin">{{ t('xsum.session.badge') }}</p>
+      <ul><li v-for="line in st!.experimentalResult" :key="line" data-testid="exp-summary-result">{{ line }}</li><li class="note">{{ st!.inference[0] }}</li></ul>
+      <p class="note">{{ t('xsum.session.note', { status: r.scenario.secondary.status }) }}</p>
     </template>
     <template v-else-if="experiment.importedComplete.value && r">
-      <h4 id="xsum-title">Registro de experimento importado (evidencia externa)</h4>
-      <p class="badge b-warn" data-testid="exp-summary-origin">Registro importado: no se ejecutó en esta sesión, su origen no está confirmado y no cuenta como confirmación interactiva realizada aquí</p>
-      <ul><li v-for="t in r.statements.experimentalResult" :key="t" data-testid="exp-summary-imported-result">{{ t }}</li></ul>
-      <p class="note">Superó la validación semántica y de integridad, pero hasta ejecutar el laboratorio en esta sesión el estado de la investigación sigue pendiente.</p>
+      <h4 id="xsum-title">{{ t('xsum.imported.title') }}</h4>
+      <p class="badge b-warn" data-testid="exp-summary-origin">{{ t('xsum.imported.badge') }}</p>
+      <ul><li v-for="line in st!.experimentalResult" :key="line" data-testid="exp-summary-imported-result">{{ line }}</li></ul>
+      <p class="note">{{ t('xsum.imported.note') }}</p>
     </template>
     <template v-else>
-      <h4 id="xsum-title">Resultado experimental G4</h4>
-      <p v-if="s.record" class="note" data-testid="exp-summary-partial">Hay un experimento incompleto o con problemas de validación en esta sesión: no se muestra ninguna conclusión.</p>
-      <p v-else class="note" data-testid="exp-summary-none">Aún no se ha ejecutado el experimento Guard OFF/ON en esta sesión.</p>
+      <h4 id="xsum-title">{{ t('xsum.none.title') }}</h4>
+      <p v-if="s.record" class="note" data-testid="exp-summary-partial">{{ t('xsum.partial') }}</p>
+      <p v-else class="note" data-testid="exp-summary-none">{{ t('xsum.empty') }}</p>
     </template>
-    <p class="actions"><button type="button" class="btn small" data-testid="goto-lab" @click="store.setView('experiment')">Abrir el laboratorio</button></p>
+    <p class="actions"><button type="button" class="btn small" data-testid="goto-lab" @click="store.setView('experiment')">{{ t('xsum.open') }}</button></p>
   </section>
 </template>

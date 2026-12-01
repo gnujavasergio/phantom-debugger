@@ -29,3 +29,10 @@ Unit `tests/export/*.test.ts` (build, summary, html hostile payloads, verify pos
 
 ## Publication tree
 `lab/g5/scripts/make-public-tree.py` copies an allowlist (apps, packages, root manifests, `.kiro`, docs, README, LICENSE, selected prepared cases) into a staging directory outside the repo, scans for secrets/absolute paths, and writes a manifest. No Git write operations.
+
+## G5 extension: internationalization design
+- Decision: no i18n library. Two typed catalogs and a reactive `t()` are enough for two languages and one SPA, add no dependency and keep the build unchanged. A library (vue-i18n) would add a dependency and runtime for no feature needed here (no plurals, no date or number formatting, no lazy loading).
+- `src/i18n/index.ts`: `locale` ref (default `en`; stored `pd.locale` honoured), `t(key, params)`, `tOr`, `setLocale(l, persist)`, `errText`. `src/i18n/msgs-*.ts`: entries `[spanish, english]`, so a key cannot exist in one language only; `MsgKey` is derived from the catalog, so a wrong key fails type checking.
+- Strings built outside templates (layout labels, trust wording, load errors, live status) call `t()` when read and keep their key (`Msg`, `ErrInfo`), so what is on screen is re-translated on a language switch.
+- Recorded wording that is data (Spanish statements inside `pd.experiment/1`, stimulus row names, the two hypothesis titles, the case title word "repetición") is mapped or rebuilt only for display (`experiment/present.ts`); the record is never edited.
+- Existing suites assert the Spanish wording and run with the stored preference `es` (`tests/setup-locale.ts`, Playwright `storageState`).

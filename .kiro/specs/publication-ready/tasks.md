@@ -16,3 +16,12 @@
 | G5-T12 | Video script, real screen captures, subtitles; Devpost draft | 033 | files |
 | G5-T13 | External publication steps (authorized only) and human step list | 032 | statuses |
 | G5-T14 | Preservation final, manifest, report, handoff, single audit ZIP | 034 | commands |
+
+## G5 extension tasks
+| ID | Task | Requirements | Verification |
+|---|---|---|---|
+| G5-T15 | i18n module, catalogs, selector | 040-042, 045 | unit + e2e |
+| G5-T16 | Localize all views, stores, layout, errors; presentation-only statements | 043, 044 | `tests/i18n.test.ts`, `e2e/i18n.spec.ts` |
+| G5-T17 | Keep existing suites on the Spanish wording; regression | 043 | full unit + e2e |
+| G5-T18 | Publish to the authorized repository, CI, Pages, public check in both languages | PR-REQ-032 | public-check |
+| G5-T19 | New English video, captions, metadata | PR-REQ-033 | ffprobe, frames |

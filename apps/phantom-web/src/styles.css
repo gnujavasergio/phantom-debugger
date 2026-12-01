@@ -56,3 +56,9 @@ ul.plain { list-style: none; padding: 0; margin: .3rem 0; } ul.plain li { paddin
 .arms { align-items: start; } table.cmp-table { width: 100%; border-collapse: collapse; font-size: .92rem; } .cmp-table th, .cmp-table td { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; } .cmp-table thead th { color: var(--violet); } .cmp-table tr.sel { background: #3a2f55; }
 .table-scroll { overflow-x: auto; } pre.json { background: #0f0c18; border: 1px solid var(--line); border-radius: 8px; padding: .6rem; overflow-x: auto; font-size: .8rem; max-height: 16rem; } .detail { position: static; margin-top: .8rem; }
 .node.t-response-released rect { fill: #f2a1ff; } .node.t-arm-started rect, .node.t-arm-completed rect { fill: #aaa3c2; } .role-off .band-bg { stroke: #ff869366; } .role-on .band-bg { stroke: #6ff0b066; }
+
+/* language selector (EN / ES) */
+.lang-switch { display: flex; align-items: center; gap: 0.35rem; margin-left: auto; }
+.lang-switch .lang-label { font-size: 1.1rem; }
+.lang-switch .btn.active { outline: 2px solid currentColor; font-weight: 700; }
+@media (max-width: 640px) { .lang-switch { margin-left: 0; } }

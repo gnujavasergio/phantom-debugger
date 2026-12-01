@@ -32,3 +32,13 @@ Authority: P09-G5 Integral Execution Plan/Prompt v1.0.0, human authorization of 
 | PR-REQ-032 | Git writes, GitHub, hosting, YouTube and Devpost actions are performed only when expressly authorized with a concrete target; otherwise artifacts and one grouped list of human steps are delivered. No URL or publication is claimed that is not publicly reachable. |
 | PR-REQ-033 | Video script (target 2:45, < 3:00) with real screen captures of the working app, English narration/subtitles; Devpost draft text in English (Costume Contest proposed); final Devpost submission only on explicit human confirmation. |
 | PR-REQ-034 | A single consolidated audit: `P09-G5-FINAL-REPORT.md` (matrix G5-W01..W15), `P09-G5-POST-CONTEST-HANDOFF.md`, `P09-G5-AUDIT-PACKAGE.zip`, SHA-256 manifest. G5 is not declared approved. |
+
+## 4. G5 extension: English-first internationalization (authorized after the technical delivery)
+| ID | Requirement |
+|---|---|
+| PR-REQ-040 | The interface is available in English and Spanish. A new visitor always starts in English, whatever the browser language; only an explicit earlier choice (localStorage key `pd.locale`) is honoured. |
+| PR-REQ-041 | A visible, keyboard-operable EN / ES switch sits in the header; switching is immediate (no reload), updates `document.documentElement.lang` and announces the change. The open case, selected event, active tab, selected hypothesis and experiment state are kept. |
+| PR-REQ-042 | Only the language preference is stored. |
+| PR-REQ-043 | Translation is presentation only: evidence, case files, event ids, hashes, contracts (`pd.case/1,2`, `pd.case-index/1`, `pd.experiment/1`, `pd.experiment.event/1`, `pd.case-export/1`), validators, `invariant.ts`, the export JSON and the English export HTML do not depend on the language. Validator problem lists and recorded evidence wording are shown as emitted. |
+| PR-REQ-044 | No translation key or untranslated interface text is visible in either language; both languages carry the same placeholders. |
+| PR-REQ-045 | Product and technical names are kept (Phantom Debugger, Time Rift, Ghost DOM, Evidence Board, Case Export, SearchRace, PASS/FAIL/CONTROL, INV-1, Guard OFF/ON). |

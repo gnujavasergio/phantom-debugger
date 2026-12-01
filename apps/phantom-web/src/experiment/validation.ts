@@ -6,6 +6,7 @@ import { buildStatements, buildWarnings, compareArms, deriveArmResult, limitatio
 import type { ArmRecord, ExperimentRecord, Guard, Scenario } from './contracts';
 import { EVENT_SCHEMA, EVENT_TYPES, EXPERIMENT_SCHEMA, GUARDS, INITIAL_STATE, MAX_EVENTS_PER_ARM, MAX_RECORD_BYTES, SOURCE_OF, STAGE } from './contracts';
 import { checkRecordIntegrity } from './integrity';
+import { msgOf, t, type Msg, type MsgKey, type Params } from '../i18n';
 
 type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -119,12 +120,13 @@ export async function validateExperiment(raw: unknown): Promise<ExperimentValida
   if (problems.length === 0) { try { integrityProblems = await checkRecordIntegrity(raw as ExperimentRecord); } catch (e) { integrityProblems = [`the integrity could not be checked (${(e as Error).message})`]; } }
   const d = isObj(raw) ? raw : {}; return { ok: problems.length === 0 && integrityProblems.length === 0, complete: d['status'] === 'complete', problems, integrityProblems };
 }
-export class ExperimentLoadError extends Error { constructor(message: string, readonly problems: string[] = []) { super(message); this.name = 'ExperimentLoadError'; } }
+export class ExperimentLoadError extends Error { constructor(message: string, readonly problems: string[] = [], readonly msg?: Msg) { super(message); this.name = 'ExperimentLoadError'; } }
+const loadErr = (key: MsgKey, params?: Params, problems: string[] = []): ExperimentLoadError => new ExperimentLoadError(t(key, params), problems, msgOf(key, params));
 /** Parses and validates the text of a record. Throws with specific problems; there is no fallback data. */
 export async function openExperimentText(text: string): Promise<ExperimentRecord> {
-  if (new TextEncoder().encode(text).length > MAX_RECORD_BYTES) throw new ExperimentLoadError(`El archivo supera ${MAX_RECORD_BYTES / 1024 / 1024} MiB`);
-  let j: unknown; try { j = JSON.parse(text); } catch { throw new ExperimentLoadError('El archivo no es JSON válido'); }
-  const v = await validateExperiment(j); if (v.problems.length) throw new ExperimentLoadError('El registro del experimento no es compatible o es inconsistente', v.problems);
-  if (v.integrityProblems.length) throw new ExperimentLoadError('La integridad del registro no se confirma: el contenido no coincide con sus hashes', v.integrityProblems);
+  if (new TextEncoder().encode(text).length > MAX_RECORD_BYTES) throw loadErr('err.tooBig', { mib: MAX_RECORD_BYTES / 1024 / 1024 });
+  let j: unknown; try { j = JSON.parse(text); } catch { throw loadErr('err.notJson'); }
+  const v = await validateExperiment(j); if (v.problems.length) throw loadErr('err.expShape', undefined, v.problems);
+  if (v.integrityProblems.length) throw loadErr('err.expIntegrity', undefined, v.integrityProblems);
   return j as ExperimentRecord;
 }

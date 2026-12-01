@@ -4,7 +4,7 @@ Phantom Debugger is a visual investigation tool for divergences between **real e
 
 Kiroween 2026 entry, proposed category: **Costume Contest**. License: MIT.
 
-> The application interface is written in **Spanish**. This README, the [judge guide](docs/JUDGE-GUIDE.md) and the exported HTML are in English. See [Limitations](#limitations).
+> The interface is available in **English (default) and Spanish**. Use the **EN / ES** switch in the header; the choice is remembered in your browser (only the language preference is stored). The recorded evidence (case files, experiment records) keeps its original wording; the exported HTML is always in English.
 
 ## The problem: SearchRace
 
@@ -27,6 +27,7 @@ CONTROL is what refutes "HTTP 429 caused it" as a sufficient cause: the 429 alon
 - **Evidence Board**: hypotheses `H-STALE-A` (supported) and `H-HTTP429` (not sufficient) with evidence for and against. Every evidence item links to events and to the original file, line and hashes.
 - **Controlled experiment (Guard OFF/ON)**: runs the scenario live in the browser with the same stimulus in both arms; only the Guard changes. Records explicit `StateCommit` events, evaluates INV-1 independently and compares the arms. The transport is **simulated** and labelled as local evidence.
 - **Case Export (P0-J)**: one versioned JSON file (`pd.case-export/1`), a simple, safe, navigable HTML page and a SHA-256 manifest. Includes an optional, separate-provenance annex with the Guard OFF/ON experiment. A built-in verifier re-checks integrity and coherence.
+- **English / Spanish interface**: English is the default for every new visitor, whatever the browser language. Switching is immediate and keeps the open case, the selected event, the active tab and the experiment. Translation is presentation only: evidence, hashes, contracts and exports do not depend on the language.
 - **Trust levels**: prepared cases (hash matches the distributed index), imported cases (external, declared by their own file), local experiments and imported experiment records stay distinct everywhere, including in exports.
 
 ## Quick start
@@ -63,6 +64,7 @@ The test counts of the delivered version are in [docs/TESTING.md](docs/TESTING.m
 ```
 apps/phantom-web/            Vue 3 + Vite + TypeScript (ESM) single-page app, static output
   public/cases-r1/           prepared cases (pd.case/2) + index (pd.case-index/1)
+  src/i18n/                  English/Spanish catalogs and the reactive translate function (presentation only)
   src/lib/                   case validation, canonical JSON, SHA-256 (Web Crypto)
   src/components/            Time Rift, Ghost DOM, Evidence Board, Limits, Controlled Experiment, Case Export
   src/experiment/            scheduler, fixture, recorder, runner, INV-1, comparison, validation (pd.experiment/1)
@@ -71,6 +73,8 @@ packages/evidence-core/      event normalization, alignment, first divergence, I
 packages/investigation-case-builder/   builds verified case files from G1 evidence
 .kiro/                       specs and steering used to build the project
 ```
+
+Technical validation details (the lists of problems found by the validators) and the original wording of recorded evidence are shown as emitted, not translated.
 
 Contracts: `pd.case/1`, `pd.case/2`, `pd.case-index/1`, `pd.experiment/1`, `pd.experiment.event/1`, `pd.case-export/1`.
 
@@ -88,7 +92,6 @@ Contracts: `pd.case/1`, `pd.case/2`, `pd.case-index/1`, `pd.experiment/1`, `pd.e
 - **Scope**: one scenario (SearchRace) and one invariant (INV-1). It is not a universal root-cause engine and does not instrument other applications.
 - **Causality**: findings are limited to the recorded runs and the controlled comparison. Correlation is not causation.
 - **Experiment transport is simulated** in the browser. It is not HTTP traffic and not a Playwright capture. It is not processed by the G2 verifier and is not signed.
-- **Interface language is Spanish**; there is no language switch.
 - No server component and no accounts: everything runs in the browser. A secure context (HTTPS or localhost) is needed for Web Crypto.
 - GitHub Pages cannot set HTTP headers; the CSP meta tag applies there.
 - The prepared cases come from one batch of G1 runs; they are not a statistical sample.

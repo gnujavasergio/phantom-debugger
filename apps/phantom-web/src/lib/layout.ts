@@ -1,4 +1,4 @@
-
+import { t as tx, tOr } from '../i18n';
 /** The structural subset of a case (or of an experiment, via adapter) that the Time Rift layout needs. A CaseFile satisfies it. */
 export interface LayoutEvent { id: string; seq: number; type: string; label: string | null; logicalRequest: string | null; predecessor: string | null; fields: { term: string | null } }
 export interface LayoutRun { runId: string; role: string; title?: string; events: readonly LayoutEvent[] }
@@ -13,9 +13,8 @@ export interface LayoutInput {
 
 export const STEP = 60; export const LEFT = 168; export const NODE_W = 44; export const NODE_H = 24; export const LANE_H = 38; export const BAND_GAP = 30; export const TOP = 14;
 const SHORT: Record<string, string> = { 'app.ready': 'RDY', 'request.issued': 'REQ', 'secondary.issued': 'SRQ', 'secondary.processed': 'SRS', 'response.processed': 'RES', decision: 'DEC', 'state.commit': 'COM', 'dom.updated': 'DOM', 'response.released': 'REL', 'arm.started': 'ARM', 'arm.completed': 'END' };
-const NAME: Record<string, string> = { 'app.ready': 'aplicación lista', 'request.issued': 'solicitud emitida', 'secondary.issued': 'solicitud secundaria emitida', 'secondary.processed': 'respuesta secundaria', 'response.processed': 'respuesta procesada', decision: 'decisión', 'state.commit': 'StateCommit', 'dom.updated': 'actualización del DOM', 'response.released': 'respuesta liberada por el controlador', 'arm.started': 'inicio del brazo', 'arm.completed': 'fin del brazo' };
 export const shortType = (t: string): string => SHORT[t] ?? t.slice(0, 3).toUpperCase();
-export const typeName = (t: string): string => NAME[t] ?? t;
+export const typeName = (type: string): string => tOr(`ev.${type}`, type);
 
 export interface TNode { id: string; runId: string; role: string; x: number; y: number; type: string; short: string; lane: string; order: number; ariaLabel: string }
 export interface TLane { key: string; name: string; y: number }
@@ -36,7 +35,7 @@ export function layoutTimeRift(c: LayoutInput): Layout {
     const ordered = [...keys.keys()].sort((a, b) => laneOrder(a) - laneOrder(b)); const lanes: TLane[] = ordered.map((k, i) => ({ key: k, name: keys.get(k) as string, y: top + 26 + i * LANE_H }));
     const nodes: TNode[] = evs.map((e, i) => {
       const lane = e.logicalRequest ?? 'app'; const y = (lanes.find((l) => l.key === lane) as TLane).y;
-      const n: TNode = { id: e.id, runId: run.runId, role: run.role, x: LEFT + i * STEP, y, type: e.type, short: shortType(e.type), lane, order: i + 1, ariaLabel: `${run.title ?? run.role}, evento ${i + 1} de ${evs.length}: ${typeName(e.type)}${e.label ? `, solicitud ${e.label}` : ''}, secuencia ${e.seq}` };
+      const n: TNode = { id: e.id, runId: run.runId, role: run.role, x: LEFT + i * STEP, y, type: e.type, short: shortType(e.type), lane, order: i + 1, ariaLabel: tx('node.aria', { run: run.title ?? run.role, i: i + 1, n: evs.length, type: typeName(e.type), req: e.label ? tx('node.aria.req', { label: e.label }) : '', seq: e.seq }) };
       nodeById.set(e.id, n); return n;
     });
     const height = 26 + lanes.length * LANE_H + 8; bands.push({ runId: run.runId, role: run.role, title: run.title ?? run.role, top, height, lanes, nodes }); top += height + BAND_GAP; maxN = Math.max(maxN, evs.length);
@@ -52,12 +51,12 @@ export function layoutTimeRift(c: LayoutInput): Layout {
     for (const am of al.ambiguities) for (const id of am.ids) unpaired.push({ id, reason: 'ambiguo', against: am.side === 'base' ? al.other : al.base });
   }
   const markers: TMarker[] = [];
-  for (const f of Object.values(c.analysis.firstIncorrectTransitions)) if (f) markers.push({ eventId: f.commitEventId, kind: 'first-transition', text: 'primera transición incorrecta' });
-  for (const cmp of c.analysis.comparisons) if (cmp.firstDivergentDecision) for (const id of [cmp.firstDivergentDecision.baseEventId, cmp.firstDivergentDecision.otherEventId]) if (!markers.some((m) => m.eventId === id && m.kind === 'first-divergence')) markers.push({ eventId: id, kind: 'first-divergence', text: 'primera decisión divergente' });
+  for (const f of Object.values(c.analysis.firstIncorrectTransitions)) if (f) markers.push({ eventId: f.commitEventId, kind: 'first-transition', text: tx('marker.firstTransition') });
+  for (const cmp of c.analysis.comparisons) if (cmp.firstDivergentDecision) for (const id of [cmp.firstDivergentDecision.baseEventId, cmp.firstDivergentDecision.otherEventId]) if (!markers.some((m) => m.eventId === id && m.kind === 'first-divergence')) markers.push({ eventId: id, kind: 'first-divergence', text: tx('marker.firstDivergence') });
   return { width: LEFT + Math.max(maxN, 1) * STEP + 20, height: top - BAND_GAP + 14, bands, links, markers, unpaired, nodeById };
 }
 function laneName(key: string, e: LayoutEvent, evs: readonly LayoutEvent[]): string {
-  if (key === 'app') return 'aplicación'; if (key === 'secondary') return 'solicitud secundaria';
+  if (key === 'app') return tx('lane.app'); if (key === 'secondary') return tx('lane.secondary');
   const issued = evs.find((x) => x.logicalRequest === key && x.type === 'request.issued'); return `${e.label ?? '?'} · «${issued?.fields.term ?? key.split(':')[1] ?? ''}»`;
 }
 

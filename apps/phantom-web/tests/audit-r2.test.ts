@@ -1,7 +1,7 @@
 // G3 R2 residual corrections: AUD-01 (internal semantic coherence), AUD-03 (event/reference correspondence, verdict/evidence coherence), trusted warning text.
 import { describe, expect, it } from 'vitest';
 import { CaseLoadError, openCaseText } from '../src/lib/loader';
-import { APP_SIGNATURE_WARNING, trustView } from '../src/lib/model';
+import { appSignatureWarning, trustView } from '../src/lib/model';
 import { LEGACY_DIR, R1_DIR, caseNames, caseText, loadCase, reseal } from './helpers';
 
 const SETS: [string, string][] = [['pd.case/1 (original)', LEGACY_DIR], ['pd.case/2 (R1)', R1_DIR]];
@@ -62,8 +62,8 @@ describe.each(SETS)('AUD-03 residual: references correspond to the events that s
 
 describe('trusted warning (integrity.note is not trusted)', () => {
   it('the application defines the warning; integrity.note is not part of the sealed content and is never shown', async () => {
-    expect(APP_SIGNATURE_WARNING).toMatch(/no es una firma digital/i); const c = structuredClone(loadCase(R1_DIR)) as any; c.integrity.note = 'CERTIFIED DIGITAL SIGNATURE'; const l = await openCaseText(JSON.stringify(c), 'import'); expect(l.file.integrity.note).toBe('CERTIFIED DIGITAL SIGNATURE'); // opens, as designed
-    const shown = [APP_SIGNATURE_WARNING, ...trustView('prepared').badges.map((b) => b.text), ...trustView('prepared').statements, ...trustView('external').badges.map((b) => b.text), ...trustView('external').statements].join(' | '); expect(shown).not.toMatch(/CERTIFIED/);
+    expect(appSignatureWarning()).toMatch(/no es una firma digital/i); const c = structuredClone(loadCase(R1_DIR)) as any; c.integrity.note = 'CERTIFIED DIGITAL SIGNATURE'; const l = await openCaseText(JSON.stringify(c), 'import'); expect(l.file.integrity.note).toBe('CERTIFIED DIGITAL SIGNATURE'); // opens, as designed
+    const shown = [appSignatureWarning(), ...trustView('prepared').badges.map((b) => b.text), ...trustView('prepared').statements, ...trustView('external').badges.map((b) => b.text), ...trustView('external').statements].join(' | '); expect(shown).not.toMatch(/CERTIFIED/);
   });
   it('no component renders integrity.note or other integrity text of the file', async () => { const { readFileSync, readdirSync } = await import('node:fs'); const { join } = await import('node:path'); const dir = join(__dirname, '..', 'src'); const walk = (d: string): string[] => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)])); for (const f of walk(dir)) if (f.endsWith('.vue')) expect(readFileSync(f, 'utf8'), f).not.toMatch(/integrity\.note|integrity\.algorithm/); });
 });
