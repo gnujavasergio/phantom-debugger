@@ -1,0 +1,9 @@
+# Security headers for hosts that read this file (Netlify, Cloudflare Pages). GitHub Pages cannot set headers; index.html carries the same CSP as a meta tag.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+/cases-r1/*
+  Cache-Control: no-cache

@@ -1,0 +1,16 @@
+{
+  "name": "phantom-debugger",
+  "version": "1.0.0",
+  "description": "Phantom Debugger: Prove the First Divergence. Visual investigation of divergences between real executions (Kiroween 2026).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Sergio Antonio Ochoa Martinez",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}

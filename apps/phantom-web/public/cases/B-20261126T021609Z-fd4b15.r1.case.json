@@ -1,0 +1,4770 @@
+{
+  "analysis": {
+    "alignments": [
+      {
+        "ambiguities": [],
+        "base": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "orderDifferences": null,
+        "other": "SR-PASS-20261126T021624Z-r01-cca831",
+        "pairs": [
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#1",
+            "differences": [],
+            "key": "-|-|app.ready",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#1",
+            "temporal": {
+              "tsWallMsDelta": -2259
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#2",
+            "differences": [],
+            "key": "1:kiro|1|request.issued",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#2",
+            "temporal": {
+              "tsWallMsDelta": -2249
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#10",
+            "differences": [],
+            "key": "1:kiro|4|response.processed",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#10",
+            "temporal": {
+              "tsWallMsDelta": -2260
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#11",
+            "differences": [
+              {
+                "base": "accepted",
+                "field": "decision",
+                "other": "rejected"
+              },
+              {
+                "base": "guard-off",
+                "field": "reason",
+                "other": "obsolete"
+              }
+            ],
+            "key": "1:kiro|5|decision",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#11",
+            "temporal": {
+              "tsWallMsDelta": -2259
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#12",
+            "differences": [
+              {
+                "base": "guard-off",
+                "field": "reason",
+                "other": "obsolete"
+              },
+              {
+                "base": "accepted",
+                "field": "kind",
+                "other": "rejected"
+              },
+              {
+                "base": true,
+                "field": "mutated",
+                "other": false
+              },
+              {
+                "base": 2,
+                "field": "versionAfter",
+                "other": 1
+              },
+              {
+                "base": {
+                  "issueSeq": 1,
+                  "itemIds": [
+                    "kiro-ide",
+                    "kiro-cli",
+                    "kiro-docs"
+                  ],
+                  "requestId": "rq-1",
+                  "term": "kiro",
+                  "version": 2
+                },
+                "field": "stateAfter",
+                "other": {
+                  "issueSeq": 2,
+                  "itemIds": [
+                    "kiroween-2026",
+                    "kiroween-rules",
+                    "kiroween-gallery"
+                  ],
+                  "requestId": "rq-2",
+                  "term": "kiroween",
+                  "version": 1
+                }
+              }
+            ],
+            "key": "1:kiro|6|state.commit",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#12",
+            "temporal": {
+              "tsWallMsDelta": -2259
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#3",
+            "differences": [],
+            "key": "2:kiroween|1|request.issued",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#3",
+            "temporal": {
+              "tsWallMsDelta": -2247
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#6",
+            "differences": [],
+            "key": "2:kiroween|4|response.processed",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#6",
+            "temporal": {
+              "tsWallMsDelta": -2246
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#7",
+            "differences": [
+              {
+                "base": "guard-off",
+                "field": "reason",
+                "other": "current"
+              }
+            ],
+            "key": "2:kiroween|5|decision",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#7",
+            "temporal": {
+              "tsWallMsDelta": -2247
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#8",
+            "differences": [
+              {
+                "base": "guard-off",
+                "field": "reason",
+                "other": "current"
+              }
+            ],
+            "key": "2:kiroween|6|state.commit",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#8",
+            "temporal": {
+              "tsWallMsDelta": -2246
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#9",
+            "differences": [],
+            "key": "2:kiroween|7|dom.updated",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#9",
+            "temporal": {
+              "tsWallMsDelta": -2246
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#4",
+            "differences": [],
+            "key": "secondary|1|secondary.issued",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#4",
+            "temporal": {
+              "tsWallMsDelta": -2247
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#5",
+            "differences": [
+              {
+                "base": 429,
+                "field": "status",
+                "other": 200
+              }
+            ],
+            "key": "secondary|4|secondary.processed",
+            "other": "SR-PASS-20261126T021624Z-r01-cca831#app#5",
+            "temporal": {
+              "tsWallMsDelta": -2249
+            }
+          }
+        ],
+        "unmatchedBase": [
+          {
+            "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#13",
+            "key": "1:kiro|7|dom.updated"
+          }
+        ],
+        "unmatchedOther": [],
+        "unverifiable": []
+      },
+      {
+        "ambiguities": [],
+        "base": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "orderDifferences": null,
+        "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "pairs": [
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#1",
+            "differences": [],
+            "key": "-|-|app.ready",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#1",
+            "temporal": {
+              "tsWallMsDelta": 2324
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#2",
+            "differences": [],
+            "key": "1:kiro|1|request.issued",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#2",
+            "temporal": {
+              "tsWallMsDelta": 2339
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#10",
+            "differences": [],
+            "key": "1:kiro|4|response.processed",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#10",
+            "temporal": {
+              "tsWallMsDelta": 2356
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#11",
+            "differences": [
+              {
+                "base": "accepted",
+                "field": "decision",
+                "other": "rejected"
+              },
+              {
+                "base": "guard-off",
+                "field": "reason",
+                "other": "obsolete"
+              }
+            ],
+            "key": "1:kiro|5|decision",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#11",
+            "temporal": {
+              "tsWallMsDelta": 2356
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#12",
+            "differences": [
+              {
+                "base": "guard-off",
+                "field": "reason",
+                "other": "obsolete"
+              },
+              {
+                "base": "accepted",
+                "field": "kind",
+                "other": "rejected"
+              },
+              {
+                "base": true,
+                "field": "mutated",
+                "other": false
+              },
+              {
+                "base": 2,
+                "field": "versionAfter",
+                "other": 1
+              },
+              {
+                "base": {
+                  "issueSeq": 1,
+                  "itemIds": [
+                    "kiro-ide",
+                    "kiro-cli",
+                    "kiro-docs"
+                  ],
+                  "requestId": "rq-1",
+                  "term": "kiro",
+                  "version": 2
+                },
+                "field": "stateAfter",
+                "other": {
+                  "issueSeq": 2,
+                  "itemIds": [
+                    "kiroween-2026",
+                    "kiroween-rules",
+                    "kiroween-gallery"
+                  ],
+                  "requestId": "rq-2",
+                  "term": "kiroween",
+                  "version": 1
+                }
+              }
+            ],
+            "key": "1:kiro|6|state.commit",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#12",
+            "temporal": {
+              "tsWallMsDelta": 2357
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#3",
+            "differences": [],
+            "key": "2:kiroween|1|request.issued",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#3",
+            "temporal": {
+              "tsWallMsDelta": 2352
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#6",
+            "differences": [],
+            "key": "2:kiroween|4|response.processed",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#6",
+            "temporal": {
+              "tsWallMsDelta": 2356
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#7",
+            "differences": [
+              {
+                "base": "guard-off",
+                "field": "reason",
+                "other": "current"
+              }
+            ],
+            "key": "2:kiroween|5|decision",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#7",
+            "temporal": {
+              "tsWallMsDelta": 2355
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#8",
+            "differences": [
+              {
+                "base": "guard-off",
+                "field": "reason",
+                "other": "current"
+              }
+            ],
+            "key": "2:kiroween|6|state.commit",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#8",
+            "temporal": {
+              "tsWallMsDelta": 2356
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#9",
+            "differences": [],
+            "key": "2:kiroween|7|dom.updated",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#9",
+            "temporal": {
+              "tsWallMsDelta": 2356
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#4",
+            "differences": [],
+            "key": "secondary|1|secondary.issued",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#4",
+            "temporal": {
+              "tsWallMsDelta": 2353
+            }
+          },
+          {
+            "base": "SR-FAIL-20261126T021626Z-r01-fd2124#app#5",
+            "differences": [],
+            "key": "secondary|4|secondary.processed",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#5",
+            "temporal": {
+              "tsWallMsDelta": 2351
+            }
+          }
+        ],
+        "unmatchedBase": [
+          {
+            "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#13",
+            "key": "1:kiro|7|dom.updated"
+          }
+        ],
+        "unmatchedOther": [],
+        "unverifiable": []
+      },
+      {
+        "ambiguities": [],
+        "base": "SR-PASS-20261126T021624Z-r01-cca831",
+        "orderDifferences": null,
+        "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "pairs": [
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#1",
+            "differences": [],
+            "key": "-|-|app.ready",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#1",
+            "temporal": {
+              "tsWallMsDelta": 4583
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#2",
+            "differences": [],
+            "key": "1:kiro|1|request.issued",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#2",
+            "temporal": {
+              "tsWallMsDelta": 4588
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#10",
+            "differences": [],
+            "key": "1:kiro|4|response.processed",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#10",
+            "temporal": {
+              "tsWallMsDelta": 4616
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#11",
+            "differences": [],
+            "key": "1:kiro|5|decision",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#11",
+            "temporal": {
+              "tsWallMsDelta": 4615
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#12",
+            "differences": [],
+            "key": "1:kiro|6|state.commit",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#12",
+            "temporal": {
+              "tsWallMsDelta": 4616
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#3",
+            "differences": [],
+            "key": "2:kiroween|1|request.issued",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#3",
+            "temporal": {
+              "tsWallMsDelta": 4599
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#6",
+            "differences": [],
+            "key": "2:kiroween|4|response.processed",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#6",
+            "temporal": {
+              "tsWallMsDelta": 4602
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#7",
+            "differences": [],
+            "key": "2:kiroween|5|decision",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#7",
+            "temporal": {
+              "tsWallMsDelta": 4602
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#8",
+            "differences": [],
+            "key": "2:kiroween|6|state.commit",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#8",
+            "temporal": {
+              "tsWallMsDelta": 4602
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#9",
+            "differences": [],
+            "key": "2:kiroween|7|dom.updated",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#9",
+            "temporal": {
+              "tsWallMsDelta": 4602
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#4",
+            "differences": [],
+            "key": "secondary|1|secondary.issued",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#4",
+            "temporal": {
+              "tsWallMsDelta": 4600
+            }
+          },
+          {
+            "base": "SR-PASS-20261126T021624Z-r01-cca831#app#5",
+            "differences": [
+              {
+                "base": 200,
+                "field": "status",
+                "other": 429
+              }
+            ],
+            "key": "secondary|4|secondary.processed",
+            "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#5",
+            "temporal": {
+              "tsWallMsDelta": 4600
+            }
+          }
+        ],
+        "unmatchedBase": [],
+        "unmatchedOther": [],
+        "unverifiable": []
+      }
+    ],
+    "comparisons": [
+      {
+        "alignedPairs": 12,
+        "base": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "corroboration": {
+          "logicalRequest": "1:kiro",
+          "refs": [
+            {
+              "file": "state-commits.jsonl",
+              "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+              "line": 2,
+              "lineSha256": "6c5ea0f090387e5aa32ee378283f3394fe919f489e5aa2d1d764da53c32aa227",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "state-commits"
+            },
+            {
+              "file": "state-commits.jsonl",
+              "fileSha256": "7d754d02faff2a587470672d8c20e8bf6ddd415ff3d118ae068c6f0128573a95",
+              "line": 2,
+              "lineSha256": "11e0c22d400d984eaecc43cf5770af53856d0defe99c8b9d98e293feb3541b65",
+              "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+              "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+              "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+              "source": "state-commits"
+            }
+          ],
+          "stateAfter": {
+            "base": {
+              "issueSeq": 1,
+              "itemIds": [
+                "kiro-ide",
+                "kiro-cli",
+                "kiro-docs"
+              ],
+              "requestId": "rq-1",
+              "term": "kiro",
+              "version": 2
+            },
+            "other": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            }
+          }
+        },
+        "firstDivergentDecision": {
+          "base": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "baseEventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#11",
+          "logicalRequest": "1:kiro",
+          "other": "SR-PASS-20261126T021624Z-r01-cca831",
+          "otherEventId": "SR-PASS-20261126T021624Z-r01-cca831#app#11",
+          "outcome": {
+            "base": "accepted",
+            "other": "rejected"
+          },
+          "processingPosition": 2,
+          "reason": {
+            "base": "guard-off",
+            "other": "obsolete"
+          },
+          "refs": [
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+              "line": 11,
+              "lineSha256": "699308aff2087267b951857c5107efc37a360cde0163615e22ac6c281ae49d08",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "app"
+            },
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+              "line": 11,
+              "lineSha256": "bf6ab88a626eb842c2405ed609c68446bf2b4451eedf2e155c07649275bb011b",
+              "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+              "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+              "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+              "source": "app"
+            }
+          ]
+        },
+        "informationalReasonDifferences": [
+          {
+            "logicalRequest": "2:kiroween",
+            "outcome": "accepted",
+            "reason": {
+              "base": "guard-off",
+              "other": "current"
+            },
+            "refs": [
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+                "line": 7,
+                "lineSha256": "adbe73bea83f8fcd9d44b8ee95d74abf5c75c02e7b8ac5f4dcb5c20126907c2b",
+                "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+                "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+                "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+                "source": "app"
+              },
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+                "line": 7,
+                "lineSha256": "8e2c6e01a7013f6af2bde21757a3a2c9570b47038a24680a52a5a809ea046245",
+                "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+                "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+                "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+                "source": "app"
+              }
+            ]
+          }
+        ],
+        "other": "SR-PASS-20261126T021624Z-r01-cca831"
+      },
+      {
+        "alignedPairs": 12,
+        "base": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "corroboration": {
+          "logicalRequest": "1:kiro",
+          "refs": [
+            {
+              "file": "state-commits.jsonl",
+              "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+              "line": 2,
+              "lineSha256": "6c5ea0f090387e5aa32ee378283f3394fe919f489e5aa2d1d764da53c32aa227",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "state-commits"
+            },
+            {
+              "file": "state-commits.jsonl",
+              "fileSha256": "8327e3a1eb6c9f50e868f037c4f3b72f2d71194c454d8ed7f9aabeac79a88380",
+              "line": 2,
+              "lineSha256": "b9ab1a44f65b41838907d742b3450c3d1781f0ae8cddb1339ff8ef11092393b3",
+              "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+              "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+              "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+              "source": "state-commits"
+            }
+          ],
+          "stateAfter": {
+            "base": {
+              "issueSeq": 1,
+              "itemIds": [
+                "kiro-ide",
+                "kiro-cli",
+                "kiro-docs"
+              ],
+              "requestId": "rq-1",
+              "term": "kiro",
+              "version": 2
+            },
+            "other": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            }
+          }
+        },
+        "firstDivergentDecision": {
+          "base": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "baseEventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#11",
+          "logicalRequest": "1:kiro",
+          "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "otherEventId": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#11",
+          "outcome": {
+            "base": "accepted",
+            "other": "rejected"
+          },
+          "processingPosition": 2,
+          "reason": {
+            "base": "guard-off",
+            "other": "obsolete"
+          },
+          "refs": [
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+              "line": 11,
+              "lineSha256": "699308aff2087267b951857c5107efc37a360cde0163615e22ac6c281ae49d08",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "app"
+            },
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+              "line": 11,
+              "lineSha256": "3ad24df9246f20440368b9fbc44cd5ca5170a6e9d248b5e008145944bac210e0",
+              "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+              "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+              "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+              "source": "app"
+            }
+          ]
+        },
+        "informationalReasonDifferences": [
+          {
+            "logicalRequest": "2:kiroween",
+            "outcome": "accepted",
+            "reason": {
+              "base": "guard-off",
+              "other": "current"
+            },
+            "refs": [
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+                "line": 7,
+                "lineSha256": "adbe73bea83f8fcd9d44b8ee95d74abf5c75c02e7b8ac5f4dcb5c20126907c2b",
+                "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+                "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+                "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+                "source": "app"
+              },
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+                "line": 7,
+                "lineSha256": "4d9f1ae103fdf93904a35d6382e156cb5da239d4329629511d2007192d2eb317",
+                "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+                "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+                "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+                "source": "app"
+              }
+            ]
+          }
+        ],
+        "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03"
+      },
+      {
+        "alignedPairs": 12,
+        "base": "SR-PASS-20261126T021624Z-r01-cca831",
+        "corroboration": null,
+        "firstDivergentDecision": null,
+        "informationalReasonDifferences": [],
+        "other": "SR-CONTROL-20261126T021629Z-r01-c7ee03"
+      }
+    ],
+    "engine": {
+      "name": "@phantom-debugger/evidence-core",
+      "version": "0.1.0"
+    },
+    "firstIncorrectTransitions": {
+      "SR-CONTROL-20261126T021629Z-r01-c7ee03": null,
+      "SR-FAIL-20261126T021626Z-r01-fd2124": {
+        "commitEventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#12",
+        "commitSeq": 2,
+        "decisionEventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#11",
+        "invariantId": "INV-1",
+        "issueSeq": 1,
+        "label": "A",
+        "latest": 2,
+        "logicalRequest": "1:kiro",
+        "refs": [
+          {
+            "file": "state-commits.jsonl",
+            "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+            "line": 2,
+            "lineSha256": "6c5ea0f090387e5aa32ee378283f3394fe919f489e5aa2d1d764da53c32aa227",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "state-commits"
+          },
+          {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 11,
+            "lineSha256": "699308aff2087267b951857c5107efc37a360cde0163615e22ac6c281ae49d08",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 3,
+            "lineSha256": "7a7fd099e4d4b68a6c20ea69605e12036e83e8bba0afeec4b6e8e022b1ede161",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          }
+        ],
+        "requestId": "rq-1",
+        "requestSequence": [
+          {
+            "eventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#2",
+            "issueSeq": 1,
+            "logicalRequest": "1:kiro",
+            "seq": 2
+          },
+          {
+            "eventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#3",
+            "issueSeq": 2,
+            "logicalRequest": "2:kiroween",
+            "seq": 3
+          }
+        ],
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "seq": 12,
+        "stateAfter": {
+          "issueSeq": 1,
+          "itemIds": [
+            "kiro-ide",
+            "kiro-cli",
+            "kiro-docs"
+          ],
+          "requestId": "rq-1",
+          "term": "kiro",
+          "version": 2
+        },
+        "stateBefore": {
+          "issueSeq": 2,
+          "itemIds": [
+            "kiroween-2026",
+            "kiroween-rules",
+            "kiroween-gallery"
+          ],
+          "requestId": "rq-2",
+          "term": "kiroween",
+          "version": 1
+        },
+        "statement": "the commit of request rq-1 (issueSeq 1) replaced the state although request issueSeq 2 had already been issued"
+      },
+      "SR-PASS-20261126T021624Z-r01-cca831": null
+    },
+    "inputs": [
+      {
+        "files": [
+          {
+            "listedInManifest": true,
+            "path": "app-events.jsonl",
+            "sha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "size": 5250
+          },
+          {
+            "listedInManifest": true,
+            "path": "state-commits.jsonl",
+            "sha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+            "size": 1424
+          },
+          {
+            "listedInManifest": true,
+            "path": "server-events.jsonl",
+            "sha256": "5e3e6fa0445ba42169d2d7c07a194db4fb063d085d5152031a7d8b785611e5be",
+            "size": 2700
+          },
+          {
+            "listedInManifest": true,
+            "path": "network.jsonl",
+            "sha256": "780d95aa7c739cc4b260daa5aeb5cbbc32cf146ddad25ec2f74877d325a654c8",
+            "size": 5243
+          },
+          {
+            "listedInManifest": true,
+            "path": "harness-events.jsonl",
+            "sha256": "34f1df9ca4f2bb766d021633ee4026c92e5159ddb42df67653386974e87467e0",
+            "size": 8090
+          }
+        ],
+        "label": "FAIL",
+        "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+        "profileMetadata": "FAIL",
+        "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "sealed": true
+      },
+      {
+        "files": [
+          {
+            "listedInManifest": true,
+            "path": "app-events.jsonl",
+            "sha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "size": 4785
+          },
+          {
+            "listedInManifest": true,
+            "path": "state-commits.jsonl",
+            "sha256": "7d754d02faff2a587470672d8c20e8bf6ddd415ff3d118ae068c6f0128573a95",
+            "size": 1455
+          },
+          {
+            "listedInManifest": true,
+            "path": "server-events.jsonl",
+            "sha256": "77dff4895b237d37a0bbf962dd53b94946d09a7ffd93c44b9b624c394d5bfa63",
+            "size": 2700
+          },
+          {
+            "listedInManifest": true,
+            "path": "network.jsonl",
+            "sha256": "db43c05561f5c4c11d1861c66b1598346b05b5d3cb1f5fbb88dcd27c002842c4",
+            "size": 5243
+          },
+          {
+            "listedInManifest": true,
+            "path": "harness-events.jsonl",
+            "sha256": "3320366fd4b96691d1cf2e62e7fca6465d1904e937d4b9510907b5afeb770e66",
+            "size": 8110
+          }
+        ],
+        "label": "PASS",
+        "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+        "profileMetadata": "PASS",
+        "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "sealed": true
+      },
+      {
+        "files": [
+          {
+            "listedInManifest": true,
+            "path": "app-events.jsonl",
+            "sha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "size": 4852
+          },
+          {
+            "listedInManifest": true,
+            "path": "state-commits.jsonl",
+            "sha256": "8327e3a1eb6c9f50e868f037c4f3b72f2d71194c454d8ed7f9aabeac79a88380",
+            "size": 1461
+          },
+          {
+            "listedInManifest": true,
+            "path": "server-events.jsonl",
+            "sha256": "0d5714079ca975ce0144885e15c9d1321a1652372c517d2bf2c7677a598b2c61",
+            "size": 2724
+          },
+          {
+            "listedInManifest": true,
+            "path": "network.jsonl",
+            "sha256": "159de6286a2cb68614e8b8717601853de0a8bd0d072d437a2bebaa634948e8cc",
+            "size": 5288
+          },
+          {
+            "listedInManifest": true,
+            "path": "harness-events.jsonl",
+            "sha256": "882cc026405de75f36be1a414d85d565b3e1114cae76576de46557eded220d7a",
+            "size": 8158
+          }
+        ],
+        "label": "CONTROL",
+        "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+        "profileMetadata": "CONTROL",
+        "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "sealed": true
+      }
+    ],
+    "integrity": {
+      "canonicalSha256": "a4b8ac640a3b64aa0d79dfed5d4faf9f06cad6cc5531c73d0f7928e7bc2b15a6"
+    },
+    "invariants": [
+      {
+        "checked": 2,
+        "invariantId": "INV-1",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "violations": [
+          {
+            "commitEventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#12",
+            "commitSeq": 2,
+            "decisionEventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#11",
+            "invariantId": "INV-1",
+            "issueSeq": 1,
+            "label": "A",
+            "latest": 2,
+            "logicalRequest": "1:kiro",
+            "refs": [
+              {
+                "file": "state-commits.jsonl",
+                "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+                "line": 2,
+                "lineSha256": "6c5ea0f090387e5aa32ee378283f3394fe919f489e5aa2d1d764da53c32aa227",
+                "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+                "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+                "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+                "source": "state-commits"
+              },
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+                "line": 11,
+                "lineSha256": "699308aff2087267b951857c5107efc37a360cde0163615e22ac6c281ae49d08",
+                "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+                "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+                "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+                "source": "app"
+              },
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+                "line": 3,
+                "lineSha256": "7a7fd099e4d4b68a6c20ea69605e12036e83e8bba0afeec4b6e8e022b1ede161",
+                "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+                "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+                "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+                "source": "app"
+              }
+            ],
+            "requestId": "rq-1",
+            "requestSequence": [
+              {
+                "eventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#2",
+                "issueSeq": 1,
+                "logicalRequest": "1:kiro",
+                "seq": 2
+              },
+              {
+                "eventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#3",
+                "issueSeq": 2,
+                "logicalRequest": "2:kiroween",
+                "seq": 3
+              }
+            ],
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "seq": 12,
+            "stateAfter": {
+              "issueSeq": 1,
+              "itemIds": [
+                "kiro-ide",
+                "kiro-cli",
+                "kiro-docs"
+              ],
+              "requestId": "rq-1",
+              "term": "kiro",
+              "version": 2
+            },
+            "stateBefore": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            },
+            "statement": "the commit of request rq-1 (issueSeq 1) replaced the state although request issueSeq 2 had already been issued"
+          }
+        ]
+      },
+      {
+        "checked": 1,
+        "invariantId": "INV-1",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "violations": []
+      },
+      {
+        "checked": 1,
+        "invariantId": "INV-1",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "violations": []
+      }
+    ],
+    "issues": [
+      {
+        "code": "unknown-data-field",
+        "field": "app.ready.afterIssueSeq",
+        "message": "app.ready.afterIssueSeq: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "app.ready.fault",
+        "message": "app.ready.fault: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.bytes",
+        "message": "checkpoint.bytes: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.file",
+        "message": "checkpoint.file: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.name",
+        "message": "checkpoint.name: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.ok",
+        "message": "checkpoint.ok: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "dom.observed.requestId",
+        "message": "dom.observed.requestId: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "dom.observed.secondaryShown",
+        "message": "dom.observed.secondaryShown: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "gate.proof.basis",
+        "message": "gate.proof.basis: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "gate.proof.elapsedMs",
+        "message": "gate.proof.elapsedMs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "gate.proof.timeoutMs",
+        "message": "gate.proof.timeoutMs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.request.query",
+        "message": "net.request.query: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.request.resourceType",
+        "message": "net.request.resourceType: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.request.url",
+        "message": "net.request.url: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.response.query",
+        "message": "net.response.query: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.response.releaseId",
+        "message": "net.response.releaseId: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.response.url",
+        "message": "net.response.url: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.ackStatus",
+        "message": "persistence.barrier.ackStatus: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.ackedCount",
+        "message": "persistence.barrier.ackedCount: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.bindingErrors",
+        "message": "persistence.barrier.bindingErrors: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.elapsedMs",
+        "message": "persistence.barrier.elapsedMs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.expectedSeq",
+        "message": "persistence.barrier.expectedSeq: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.expectedSetStatus",
+        "message": "persistence.barrier.expectedSetStatus: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.incompleteReason",
+        "message": "persistence.barrier.incompleteReason: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.missing",
+        "message": "persistence.barrier.missing: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.pageBuffer",
+        "message": "persistence.barrier.pageBuffer: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.postFreezeCount",
+        "message": "persistence.barrier.postFreezeCount: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.received",
+        "message": "persistence.barrier.received: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.status",
+        "message": "persistence.barrier.status: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.syncErrors",
+        "message": "persistence.barrier.syncErrors: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.unobserved",
+        "message": "persistence.barrier.unobserved: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.voided",
+        "message": "persistence.barrier.voided: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.voidedReceived",
+        "message": "persistence.barrier.voidedReceived: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "response.released.proofRefs",
+        "message": "response.released.proofRefs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.finalized.captureStatus",
+        "message": "run.finalized.captureStatus: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.isolation",
+        "message": "run.started.isolation: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.profile",
+        "message": "run.started.profile: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.purpose",
+        "message": "run.started.purpose: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.rep",
+        "message": "run.started.rep: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "app.ready.afterIssueSeq",
+        "message": "app.ready.afterIssueSeq: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "app.ready.fault",
+        "message": "app.ready.fault: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.bytes",
+        "message": "checkpoint.bytes: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.file",
+        "message": "checkpoint.file: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.name",
+        "message": "checkpoint.name: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.ok",
+        "message": "checkpoint.ok: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "dom.observed.requestId",
+        "message": "dom.observed.requestId: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "dom.observed.secondaryShown",
+        "message": "dom.observed.secondaryShown: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "gate.proof.basis",
+        "message": "gate.proof.basis: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "gate.proof.elapsedMs",
+        "message": "gate.proof.elapsedMs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "gate.proof.timeoutMs",
+        "message": "gate.proof.timeoutMs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.request.query",
+        "message": "net.request.query: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.request.resourceType",
+        "message": "net.request.resourceType: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.request.url",
+        "message": "net.request.url: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.response.query",
+        "message": "net.response.query: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.response.releaseId",
+        "message": "net.response.releaseId: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.response.url",
+        "message": "net.response.url: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.ackStatus",
+        "message": "persistence.barrier.ackStatus: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.ackedCount",
+        "message": "persistence.barrier.ackedCount: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.bindingErrors",
+        "message": "persistence.barrier.bindingErrors: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.elapsedMs",
+        "message": "persistence.barrier.elapsedMs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.expectedSeq",
+        "message": "persistence.barrier.expectedSeq: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.expectedSetStatus",
+        "message": "persistence.barrier.expectedSetStatus: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.incompleteReason",
+        "message": "persistence.barrier.incompleteReason: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.missing",
+        "message": "persistence.barrier.missing: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.pageBuffer",
+        "message": "persistence.barrier.pageBuffer: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.postFreezeCount",
+        "message": "persistence.barrier.postFreezeCount: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.received",
+        "message": "persistence.barrier.received: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.status",
+        "message": "persistence.barrier.status: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.syncErrors",
+        "message": "persistence.barrier.syncErrors: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.unobserved",
+        "message": "persistence.barrier.unobserved: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.voided",
+        "message": "persistence.barrier.voided: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.voidedReceived",
+        "message": "persistence.barrier.voidedReceived: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "response.released.proofRefs",
+        "message": "response.released.proofRefs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.finalized.captureStatus",
+        "message": "run.finalized.captureStatus: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.isolation",
+        "message": "run.started.isolation: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.profile",
+        "message": "run.started.profile: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.purpose",
+        "message": "run.started.purpose: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.rep",
+        "message": "run.started.rep: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "app.ready.afterIssueSeq",
+        "message": "app.ready.afterIssueSeq: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "app.ready.fault",
+        "message": "app.ready.fault: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.bytes",
+        "message": "checkpoint.bytes: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.file",
+        "message": "checkpoint.file: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.name",
+        "message": "checkpoint.name: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "checkpoint.ok",
+        "message": "checkpoint.ok: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "dom.observed.requestId",
+        "message": "dom.observed.requestId: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "dom.observed.secondaryShown",
+        "message": "dom.observed.secondaryShown: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "gate.proof.basis",
+        "message": "gate.proof.basis: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "gate.proof.elapsedMs",
+        "message": "gate.proof.elapsedMs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "gate.proof.timeoutMs",
+        "message": "gate.proof.timeoutMs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.request.query",
+        "message": "net.request.query: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.request.resourceType",
+        "message": "net.request.resourceType: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.request.url",
+        "message": "net.request.url: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.response.query",
+        "message": "net.response.query: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.response.releaseId",
+        "message": "net.response.releaseId: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "net.response.url",
+        "message": "net.response.url: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.ackStatus",
+        "message": "persistence.barrier.ackStatus: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.ackedCount",
+        "message": "persistence.barrier.ackedCount: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.bindingErrors",
+        "message": "persistence.barrier.bindingErrors: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.elapsedMs",
+        "message": "persistence.barrier.elapsedMs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.expectedSeq",
+        "message": "persistence.barrier.expectedSeq: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.expectedSetStatus",
+        "message": "persistence.barrier.expectedSetStatus: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.incompleteReason",
+        "message": "persistence.barrier.incompleteReason: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.missing",
+        "message": "persistence.barrier.missing: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.pageBuffer",
+        "message": "persistence.barrier.pageBuffer: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.postFreezeCount",
+        "message": "persistence.barrier.postFreezeCount: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.received",
+        "message": "persistence.barrier.received: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.status",
+        "message": "persistence.barrier.status: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.syncErrors",
+        "message": "persistence.barrier.syncErrors: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.unobserved",
+        "message": "persistence.barrier.unobserved: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.voided",
+        "message": "persistence.barrier.voided: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "persistence.barrier.voidedReceived",
+        "message": "persistence.barrier.voidedReceived: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "response.released.proofRefs",
+        "message": "response.released.proofRefs: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.finalized.captureStatus",
+        "message": "run.finalized.captureStatus: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.isolation",
+        "message": "run.started.isolation: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.profile",
+        "message": "run.started.profile: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.purpose",
+        "message": "run.started.purpose: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      },
+      {
+        "code": "unknown-data-field",
+        "field": "run.started.rep",
+        "message": "run.started.rep: data field outside the required set of the catalogue (accepted by policy for this event type)",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "severity": "info"
+      }
+    ],
+    "limits": {
+      "doesNotShow": [
+        "a cause beyond what a controlled comparison of the runs supports",
+        "that the same behaviour holds in other applications, machines, timings or inputs",
+        "any invariant other than the ones listed in `invariants`",
+        "the correspondence between application events and the server and network records when those logs were not read (see `uncertainties`)"
+      ],
+      "statement": "The first divergent decision and the first incorrect transition are the first OBSERVABLE divergence in the recorded events of these runs, judged by the listed invariants. They are not a universal root cause."
+    },
+    "runs": [
+      {
+        "events": 13,
+        "label": "FAIL",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "sources": {
+          "app": 13
+        }
+      },
+      {
+        "events": 12,
+        "label": "PASS",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "sources": {
+          "app": 12
+        }
+      },
+      {
+        "events": 12,
+        "label": "CONTROL",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "sources": {
+          "app": 12
+        }
+      }
+    ],
+    "schema": "pd.analysis/1",
+    "status": "analyzed",
+    "uncertainties": []
+  },
+  "builder": {
+    "name": "@phantom-debugger/investigation-case-builder",
+    "version": "0.1.0"
+  },
+  "caseId": "B-20261126T021609Z-fd4b15.r1",
+  "ghost": {
+    "runs": [
+      {
+        "final": {
+          "commitSeq": 2,
+          "itemIds": [
+            "kiro-ide",
+            "kiro-cli",
+            "kiro-docs"
+          ],
+          "regionSha256": "4e0ba352930ecb3b6673737d5821f0f2962d355d87550144a1db79754e893f5d",
+          "renderSeq": 13,
+          "requestId": "rq-1",
+          "secondaryShown": "429",
+          "term": "kiro"
+        },
+        "role": "FAIL",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "steps": [
+          {
+            "activeQuery": "kiroween",
+            "after": {
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "term": "kiroween",
+              "version": 1
+            },
+            "applied": true,
+            "before": {
+              "itemIds": [],
+              "term": null,
+              "version": 0
+            },
+            "commitSeq": 1,
+            "committedQuery": "kiroween",
+            "correct": true,
+            "decision": "accepted",
+            "domUpdateEventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#9",
+            "eventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#8",
+            "guard": "OFF",
+            "label": "B",
+            "latestIssuedSeq": 2,
+            "logicalRequest": "2:kiroween",
+            "overwrite": false,
+            "reason": "guard-off",
+            "refs": [
+              {
+                "file": "state-commits.jsonl",
+                "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+                "line": 1,
+                "lineSha256": "1c8e9dbb7aa378d623aab94b32300f4e08cf01bc40ce9be21ed4294a70758902",
+                "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+                "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+                "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+                "source": "state-commits"
+              },
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+                "line": 7,
+                "lineSha256": "adbe73bea83f8fcd9d44b8ee95d74abf5c75c02e7b8ac5f4dcb5c20126907c2b",
+                "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+                "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+                "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+                "source": "app"
+              }
+            ],
+            "requestId": "rq-2",
+            "seq": 8
+          },
+          {
+            "activeQuery": "kiroween",
+            "after": {
+              "itemIds": [
+                "kiro-ide",
+                "kiro-cli",
+                "kiro-docs"
+              ],
+              "term": "kiro",
+              "version": 2
+            },
+            "applied": true,
+            "before": {
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "term": "kiroween",
+              "version": 1
+            },
+            "commitSeq": 2,
+            "committedQuery": "kiro",
+            "correct": false,
+            "decision": "accepted",
+            "domUpdateEventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#13",
+            "eventId": "SR-FAIL-20261126T021626Z-r01-fd2124#app#12",
+            "guard": "OFF",
+            "label": "A",
+            "latestIssuedSeq": 2,
+            "logicalRequest": "1:kiro",
+            "overwrite": true,
+            "reason": "guard-off",
+            "refs": [
+              {
+                "file": "state-commits.jsonl",
+                "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+                "line": 2,
+                "lineSha256": "6c5ea0f090387e5aa32ee378283f3394fe919f489e5aa2d1d764da53c32aa227",
+                "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+                "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+                "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+                "source": "state-commits"
+              },
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+                "line": 11,
+                "lineSha256": "699308aff2087267b951857c5107efc37a360cde0163615e22ac6c281ae49d08",
+                "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+                "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+                "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+                "source": "app"
+              }
+            ],
+            "requestId": "rq-1",
+            "seq": 12
+          }
+        ]
+      },
+      {
+        "final": {
+          "commitSeq": 1,
+          "itemIds": [
+            "kiroween-2026",
+            "kiroween-rules",
+            "kiroween-gallery"
+          ],
+          "regionSha256": "1326067823ce02b3a7bfc0f13374c8d977105a7463cd464a67a6b97b3b1bcbd2",
+          "renderSeq": 9,
+          "requestId": "rq-2",
+          "secondaryShown": "200",
+          "term": "kiroween"
+        },
+        "role": "PASS",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+        "steps": [
+          {
+            "activeQuery": "kiroween",
+            "after": {
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "term": "kiroween",
+              "version": 1
+            },
+            "applied": true,
+            "before": {
+              "itemIds": [],
+              "term": null,
+              "version": 0
+            },
+            "commitSeq": 1,
+            "committedQuery": "kiroween",
+            "correct": true,
+            "decision": "accepted",
+            "domUpdateEventId": "SR-PASS-20261126T021624Z-r01-cca831#app#9",
+            "eventId": "SR-PASS-20261126T021624Z-r01-cca831#app#8",
+            "guard": "ON",
+            "label": "B",
+            "latestIssuedSeq": 2,
+            "logicalRequest": "2:kiroween",
+            "overwrite": false,
+            "reason": "current",
+            "refs": [
+              {
+                "file": "state-commits.jsonl",
+                "fileSha256": "7d754d02faff2a587470672d8c20e8bf6ddd415ff3d118ae068c6f0128573a95",
+                "line": 1,
+                "lineSha256": "c6522d7f211826afafb15f41ff702eee1ff129446d6dbe674149c51daf8a9d48",
+                "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+                "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+                "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+                "source": "state-commits"
+              },
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+                "line": 7,
+                "lineSha256": "8e2c6e01a7013f6af2bde21757a3a2c9570b47038a24680a52a5a809ea046245",
+                "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+                "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+                "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+                "source": "app"
+              }
+            ],
+            "requestId": "rq-2",
+            "seq": 8
+          },
+          {
+            "activeQuery": "kiroween",
+            "after": {
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "term": "kiroween",
+              "version": 1
+            },
+            "applied": false,
+            "before": {
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "term": "kiroween",
+              "version": 1
+            },
+            "commitSeq": 2,
+            "committedQuery": "kiro",
+            "correct": true,
+            "decision": "rejected",
+            "domUpdateEventId": null,
+            "eventId": "SR-PASS-20261126T021624Z-r01-cca831#app#12",
+            "guard": "ON",
+            "label": "A",
+            "latestIssuedSeq": 2,
+            "logicalRequest": "1:kiro",
+            "overwrite": false,
+            "reason": "obsolete",
+            "refs": [
+              {
+                "file": "state-commits.jsonl",
+                "fileSha256": "7d754d02faff2a587470672d8c20e8bf6ddd415ff3d118ae068c6f0128573a95",
+                "line": 2,
+                "lineSha256": "11e0c22d400d984eaecc43cf5770af53856d0defe99c8b9d98e293feb3541b65",
+                "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+                "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+                "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+                "source": "state-commits"
+              },
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+                "line": 11,
+                "lineSha256": "bf6ab88a626eb842c2405ed609c68446bf2b4451eedf2e155c07649275bb011b",
+                "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+                "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+                "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+                "source": "app"
+              }
+            ],
+            "requestId": "rq-1",
+            "seq": 12
+          }
+        ]
+      },
+      {
+        "final": {
+          "commitSeq": 1,
+          "itemIds": [
+            "kiroween-2026",
+            "kiroween-rules",
+            "kiroween-gallery"
+          ],
+          "regionSha256": "1326067823ce02b3a7bfc0f13374c8d977105a7463cd464a67a6b97b3b1bcbd2",
+          "renderSeq": 9,
+          "requestId": "rq-2",
+          "secondaryShown": "429",
+          "term": "kiroween"
+        },
+        "role": "CONTROL",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "steps": [
+          {
+            "activeQuery": "kiroween",
+            "after": {
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "term": "kiroween",
+              "version": 1
+            },
+            "applied": true,
+            "before": {
+              "itemIds": [],
+              "term": null,
+              "version": 0
+            },
+            "commitSeq": 1,
+            "committedQuery": "kiroween",
+            "correct": true,
+            "decision": "accepted",
+            "domUpdateEventId": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#9",
+            "eventId": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#8",
+            "guard": "ON",
+            "label": "B",
+            "latestIssuedSeq": 2,
+            "logicalRequest": "2:kiroween",
+            "overwrite": false,
+            "reason": "current",
+            "refs": [
+              {
+                "file": "state-commits.jsonl",
+                "fileSha256": "8327e3a1eb6c9f50e868f037c4f3b72f2d71194c454d8ed7f9aabeac79a88380",
+                "line": 1,
+                "lineSha256": "11d441ff0fb4740b9eb77ed0ea3185ddca126cfb0ce44eff945c12144199e5a7",
+                "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+                "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+                "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+                "source": "state-commits"
+              },
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+                "line": 7,
+                "lineSha256": "4d9f1ae103fdf93904a35d6382e156cb5da239d4329629511d2007192d2eb317",
+                "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+                "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+                "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+                "source": "app"
+              }
+            ],
+            "requestId": "rq-2",
+            "seq": 8
+          },
+          {
+            "activeQuery": "kiroween",
+            "after": {
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "term": "kiroween",
+              "version": 1
+            },
+            "applied": false,
+            "before": {
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "term": "kiroween",
+              "version": 1
+            },
+            "commitSeq": 2,
+            "committedQuery": "kiro",
+            "correct": true,
+            "decision": "rejected",
+            "domUpdateEventId": null,
+            "eventId": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#12",
+            "guard": "ON",
+            "label": "A",
+            "latestIssuedSeq": 2,
+            "logicalRequest": "1:kiro",
+            "overwrite": false,
+            "reason": "obsolete",
+            "refs": [
+              {
+                "file": "state-commits.jsonl",
+                "fileSha256": "8327e3a1eb6c9f50e868f037c4f3b72f2d71194c454d8ed7f9aabeac79a88380",
+                "line": 2,
+                "lineSha256": "b9ab1a44f65b41838907d742b3450c3d1781f0ae8cddb1339ff8ef11092393b3",
+                "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+                "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+                "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+                "source": "state-commits"
+              },
+              {
+                "file": "app-events.jsonl",
+                "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+                "line": 11,
+                "lineSha256": "3ad24df9246f20440368b9fbc44cd5ca5170a6e9d248b5e008145944bac210e0",
+                "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+                "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+                "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+                "source": "app"
+              }
+            ],
+            "requestId": "rq-1",
+            "seq": 12
+          }
+        ]
+      }
+    ]
+  },
+  "hypotheses": [
+    {
+      "evidence": [
+        {
+          "eventIds": [
+            "SR-FAIL-20261126T021626Z-r01-fd2124#app#5"
+          ],
+          "id": "h429-SR-FAIL-20261126T021626Z-r01-fd2124",
+          "kind": "favorable",
+          "refs": [
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+              "line": 5,
+              "lineSha256": "49efebd0995614ad9091769a35381994e8d47c717e246865b75fa82c9421fe13",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "app"
+            }
+          ],
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "summary": "FAIL (SR-FAIL-20261126T021626Z-r01-fd2124): the secondary response was 429 and INV-1 was violated (co-occurrence only, not causation)."
+        },
+        {
+          "eventIds": [
+            "SR-FAIL-20261126T021626Z-r01-fd2124#app#5"
+          ],
+          "id": "h429-nostate-SR-FAIL-20261126T021626Z-r01-fd2124",
+          "kind": "contradictory",
+          "refs": [
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+              "line": 5,
+              "lineSha256": "49efebd0995614ad9091769a35381994e8d47c717e246865b75fa82c9421fe13",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "app"
+            }
+          ],
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "summary": "FAIL (SR-FAIL-20261126T021626Z-r01-fd2124): the 429 response did not change the application version (versionBefore equals versionAfter)."
+        },
+        {
+          "eventIds": [
+            "SR-PASS-20261126T021624Z-r01-cca831#app#5"
+          ],
+          "id": "h429-SR-PASS-20261126T021624Z-r01-cca831",
+          "kind": "favorable",
+          "refs": [
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+              "line": 5,
+              "lineSha256": "68d6441cc8409c4ecd94067e8ab47869de257c2f28238b9ae8590969adf8935e",
+              "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+              "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+              "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+              "source": "app"
+            }
+          ],
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "summary": "PASS (SR-PASS-20261126T021624Z-r01-cca831): secondary response 200 and no violation (consistent with the hypothesis, but equally consistent with its absence)."
+        },
+        {
+          "eventIds": [
+            "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#5"
+          ],
+          "id": "h429-SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "kind": "contradictory",
+          "refs": [
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+              "line": 5,
+              "lineSha256": "f479cb6ccd944388e46557d78eef920eb4c194f13443553545f0ae29aaab5c30",
+              "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+              "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+              "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+              "source": "app"
+            }
+          ],
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "summary": "CONTROL (SR-CONTROL-20261126T021629Z-r01-c7ee03): the secondary response was 429 and INV-1 was NOT violated (guard ON): a 429 alone did not reproduce the defect."
+        },
+        {
+          "eventIds": [
+            "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#5"
+          ],
+          "id": "h429-nostate-SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "kind": "contradictory",
+          "refs": [
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+              "line": 5,
+              "lineSha256": "f479cb6ccd944388e46557d78eef920eb4c194f13443553545f0ae29aaab5c30",
+              "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+              "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+              "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+              "source": "app"
+            }
+          ],
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "summary": "CONTROL (SR-CONTROL-20261126T021629Z-r01-c7ee03): the 429 response did not change the application version (versionBefore equals versionAfter)."
+        },
+        {
+          "eventIds": [],
+          "id": "h429-cmp-SR-PASS-20261126T021624Z-r01-cca831-SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "kind": "contradictory",
+          "refs": [],
+          "runId": null,
+          "summary": "PASS vs CONTROL: the secondary status differs (200 vs 429) and it is the only aligned difference; there is no divergent decision."
+        }
+      ],
+      "id": "H-HTTP429",
+      "scope": "Limited to the runs of this case and the experiment conditions.",
+      "statement": "The 429 response of the secondary request explains the wrong final state.",
+      "status": "not-sufficient",
+      "title": "HTTP 429 como sospechoso",
+      "verdict": "HTTP 429 is not sufficient to reproduce the defect under the observed conditions: a run with a 429 secondary response kept the invariant. This does not show that a 429 can never cause errors."
+    },
+    {
+      "evidence": [
+        {
+          "eventIds": [
+            "SR-FAIL-20261126T021626Z-r01-fd2124#app#12"
+          ],
+          "id": "hstale-SR-FAIL-20261126T021626Z-r01-fd2124-12",
+          "kind": "favorable",
+          "refs": [
+            {
+              "file": "state-commits.jsonl",
+              "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+              "line": 2,
+              "lineSha256": "6c5ea0f090387e5aa32ee378283f3394fe919f489e5aa2d1d764da53c32aa227",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "state-commits"
+            },
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+              "line": 11,
+              "lineSha256": "699308aff2087267b951857c5107efc37a360cde0163615e22ac6c281ae49d08",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "app"
+            },
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+              "line": 3,
+              "lineSha256": "7a7fd099e4d4b68a6c20ea69605e12036e83e8bba0afeec4b6e8e022b1ede161",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "app"
+            }
+          ],
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "summary": "FAIL (SR-FAIL-20261126T021626Z-r01-fd2124): the commit of request 1:kiro (issueSeq 1) replaced the state although issueSeq 2 had already been issued (INV-1)."
+        },
+        {
+          "eventIds": [
+            "SR-FAIL-20261126T021626Z-r01-fd2124#app#11",
+            "SR-PASS-20261126T021624Z-r01-cca831#app#11"
+          ],
+          "id": "hstale-div-SR-FAIL-20261126T021626Z-r01-fd2124-SR-PASS-20261126T021624Z-r01-cca831",
+          "kind": "favorable",
+          "refs": [
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+              "line": 11,
+              "lineSha256": "699308aff2087267b951857c5107efc37a360cde0163615e22ac6c281ae49d08",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "app"
+            },
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+              "line": 11,
+              "lineSha256": "bf6ab88a626eb842c2405ed609c68446bf2b4451eedf2e155c07649275bb011b",
+              "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+              "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+              "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+              "source": "app"
+            }
+          ],
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "summary": "1:kiro: accepted in SR-FAIL-20261126T021626Z-r01-fd2124 and rejected in SR-PASS-20261126T021624Z-r01-cca831 (reason guard-off vs obsolete)."
+        },
+        {
+          "eventIds": [
+            "SR-FAIL-20261126T021626Z-r01-fd2124#app#11",
+            "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#11"
+          ],
+          "id": "hstale-div-SR-FAIL-20261126T021626Z-r01-fd2124-SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "kind": "favorable",
+          "refs": [
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+              "line": 11,
+              "lineSha256": "699308aff2087267b951857c5107efc37a360cde0163615e22ac6c281ae49d08",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "app"
+            },
+            {
+              "file": "app-events.jsonl",
+              "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+              "line": 11,
+              "lineSha256": "3ad24df9246f20440368b9fbc44cd5ca5170a6e9d248b5e008145944bac210e0",
+              "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+              "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+              "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+              "source": "app"
+            }
+          ],
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "summary": "1:kiro: accepted in SR-FAIL-20261126T021626Z-r01-fd2124 and rejected in SR-CONTROL-20261126T021629Z-r01-c7ee03 (reason guard-off vs obsolete)."
+        },
+        {
+          "eventIds": [],
+          "id": "hstale-corr-SR-FAIL-20261126T021626Z-r01-fd2124-SR-PASS-20261126T021624Z-r01-cca831",
+          "kind": "favorable",
+          "refs": [
+            {
+              "file": "state-commits.jsonl",
+              "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+              "line": 2,
+              "lineSha256": "6c5ea0f090387e5aa32ee378283f3394fe919f489e5aa2d1d764da53c32aa227",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "state-commits"
+            },
+            {
+              "file": "state-commits.jsonl",
+              "fileSha256": "7d754d02faff2a587470672d8c20e8bf6ddd415ff3d118ae068c6f0128573a95",
+              "line": 2,
+              "lineSha256": "11e0c22d400d984eaecc43cf5770af53856d0defe99c8b9d98e293feb3541b65",
+              "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+              "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+              "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+              "source": "state-commits"
+            }
+          ],
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "summary": "After the commit of 1:kiro the visible state differs between SR-FAIL-20261126T021626Z-r01-fd2124 and SR-PASS-20261126T021624Z-r01-cca831."
+        },
+        {
+          "eventIds": [],
+          "id": "hstale-corr-SR-FAIL-20261126T021626Z-r01-fd2124-SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "kind": "favorable",
+          "refs": [
+            {
+              "file": "state-commits.jsonl",
+              "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+              "line": 2,
+              "lineSha256": "6c5ea0f090387e5aa32ee378283f3394fe919f489e5aa2d1d764da53c32aa227",
+              "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+              "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+              "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+              "source": "state-commits"
+            },
+            {
+              "file": "state-commits.jsonl",
+              "fileSha256": "8327e3a1eb6c9f50e868f037c4f3b72f2d71194c454d8ed7f9aabeac79a88380",
+              "line": 2,
+              "lineSha256": "b9ab1a44f65b41838907d742b3450c3d1781f0ae8cddb1339ff8ef11092393b3",
+              "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+              "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+              "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+              "source": "state-commits"
+            }
+          ],
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "summary": "After the commit of 1:kiro the visible state differs between SR-FAIL-20261126T021626Z-r01-fd2124 and SR-CONTROL-20261126T021629Z-r01-c7ee03."
+        },
+        {
+          "eventIds": [],
+          "id": "hstale-clean-SR-PASS-20261126T021624Z-r01-cca831",
+          "kind": "favorable",
+          "refs": [],
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "summary": "PASS (SR-PASS-20261126T021624Z-r01-cca831): the stale response was not applied; INV-1 holds (guard ON)."
+        },
+        {
+          "eventIds": [],
+          "id": "hstale-clean-SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "kind": "favorable",
+          "refs": [],
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "summary": "CONTROL (SR-CONTROL-20261126T021629Z-r01-c7ee03): the stale response was not applied; INV-1 holds (guard ON)."
+        },
+        {
+          "eventIds": [],
+          "id": "hstale-confound",
+          "kind": "neutral",
+          "refs": [],
+          "runId": null,
+          "summary": "The runs differ in the guard setting (OFF / ON): the observed difference is confounded with it until the controlled Guard OFF/ON experiment (G4)."
+        }
+      ],
+      "id": "H-STALE-A",
+      "scope": "Limited to the runs of this case; correlation and divergence are not universal causation.",
+      "statement": "The response of the older request A was applied after B and overwrote the newer state.",
+      "status": "supported",
+      "title": "Respuesta obsoleta A",
+      "verdict": "Supported by the observed data: the first divergent decision and the first incorrect transition are the acceptance of request A. This is observational; the interactive Guard OFF/ON confirmation belongs to G4, and no universal cause is claimed."
+    }
+  ],
+  "integrity": {
+    "algorithm": "sha256 over canonical JSON",
+    "canonicalSha256": "c81d9adfb472ad814fd2d4cbad46ac69106e4d2c9d419b8cd8fb3ddc15991edb",
+    "note": "SHA-256 hashes verify integrity only. They are not a digital signature and do not prove authorship or time.",
+    "sections": {
+      "analysis": "6bc686192cf27cbd62d7f8f37975735617ce19023b374f7be6ebe80ca1d318b2",
+      "ghost": "8aaed57d5cd1518bd99330961cd7ffcaf46f7f27767abb57304b8f2bfae858f8",
+      "header": "4ed919814492a82ac876eec825208648347443239d6a415eb3a11e3054b5a9ad",
+      "hypotheses": "3bf5c7fd5aa4a92b7aca490b37186ba41ce8c22b4c45717be3932ffb804986d1",
+      "limits": "7faf2e151eb5dddd14a65fa1803659f2d7310026bcd27e9e9b3ef6ae79823363",
+      "runs": "83a03d04ab741947d9c539c88f601cf85a10e3fde330bed9d02af44957918a69",
+      "source": "ee14075371b4b315443fe74acb49d0a563cac801f4318ee7e895e2d582e71658",
+      "verification": "12930a76d5da1d1263198026a5fbed2f15993556336787d2bb8c5bb476d9ce9e"
+    }
+  },
+  "limits": {
+    "doesNotShow": [
+      "a cause beyond what a controlled comparison of the runs supports",
+      "that the same behaviour holds in other applications, machines, timings or inputs",
+      "any invariant other than the ones listed in `invariants`",
+      "the correspondence between application events and the server and network records when those logs were not read (see `uncertainties`)"
+    ],
+    "notes": [
+      "The comparison is observational. The interactive Guard OFF/ON experiment that would confirm the cause belongs to G4.",
+      "HTTP 429 is evaluated only under the conditions of these runs. This case does not show that a 429 can never cause errors.",
+      "Verification of the raw files happened when this case was generated. From a browser only the hashes of this case file can be recomputed.",
+      "SHA-256 hashes verify integrity only. They are not digital signatures and do not prove authorship or time.",
+      "Ghost DOM compares the SearchRace state (query and result ids). It is not a universal DOM comparison."
+    ],
+    "statement": "The first divergent decision and the first incorrect transition are the first OBSERVABLE divergence in the recorded events of these runs, judged by the listed invariants. They are not a universal root cause."
+  },
+  "runs": [
+    {
+      "events": [
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#1",
+          "issueSeq": null,
+          "label": null,
+          "logicalRequest": null,
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 13.599999994039536,
+            "tsWallMs": 1795659387079
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 1,
+            "lineSha256": "3fd1fffc32a7496bf66494911e53fbe9be086e6f8e4eca2bf3287e15c7c50caa",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": null,
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 1,
+          "source": "app",
+          "stage": null,
+          "type": "app.ready"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": "kiro",
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#2",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 75.09999999403954,
+            "tsWallMs": 1795659387140
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 2,
+            "lineSha256": "a6c53863e871ae79ca900a5f81c55a5e2749498c3703b360cd368011352159da",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-1",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 2,
+          "source": "app",
+          "stage": 1,
+          "type": "request.issued"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": "kiroween",
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#3",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 120.20000000298023,
+            "tsWallMs": 1795659387186
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 3,
+            "lineSha256": "7a7fd099e4d4b68a6c20ea69605e12036e83e8bba0afeec4b6e8e022b1ede161",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-2",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 3,
+          "source": "app",
+          "stage": 1,
+          "type": "request.issued"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#4",
+          "issueSeq": null,
+          "label": "S",
+          "logicalRequest": "secondary",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 120.5,
+            "tsWallMs": 1795659387186
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 4,
+            "lineSha256": "c3775c71e77b89797159eee710a9f28bf52324132aa31f7d7a78058856e43882",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-s1",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 4,
+          "source": "app",
+          "stage": 1,
+          "type": "secondary.issued"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": 429,
+            "term": null,
+            "versionAfter": 0,
+            "versionBefore": 0
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#5",
+          "issueSeq": null,
+          "label": "S",
+          "logicalRequest": "secondary",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 135.09999999403954,
+            "tsWallMs": 1795659387200
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 5,
+            "lineSha256": "49efebd0995614ad9091769a35381994e8d47c717e246865b75fa82c9421fe13",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-s1",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 5,
+          "source": "app",
+          "stage": 4,
+          "type": "secondary.processed"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": 200,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#6",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 145.09999999403954,
+            "tsWallMs": 1795659387210
+          },
+          "predecessor": "SR-FAIL-20261126T021626Z-r01-fd2124#app#3",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 6,
+            "lineSha256": "c00a2870d766cb4846c7f8fce8d0e68765b7a222c5f0d360eea4e283a72f0532",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 6,
+          "source": "app",
+          "stage": 4,
+          "type": "response.processed"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": "accepted",
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": 2,
+            "mutated": null,
+            "reason": "guard-off",
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#7",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 145.29999999701977,
+            "tsWallMs": 1795659387211
+          },
+          "predecessor": "SR-FAIL-20261126T021626Z-r01-fd2124#app#6",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 7,
+            "lineSha256": "adbe73bea83f8fcd9d44b8ee95d74abf5c75c02e7b8ac5f4dcb5c20126907c2b",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 7,
+          "source": "app",
+          "stage": 5,
+          "type": "decision"
+        },
+        {
+          "fields": {
+            "commitSeq": 1,
+            "decision": null,
+            "itemIds": null,
+            "kind": "accepted",
+            "latestIssuedSeq": 2,
+            "mutated": true,
+            "reason": "guard-off",
+            "stateAfter": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            },
+            "stateBefore": {
+              "issueSeq": null,
+              "itemIds": [],
+              "requestId": null,
+              "term": null,
+              "version": 0
+            },
+            "status": null,
+            "term": "kiroween",
+            "versionAfter": 1,
+            "versionBefore": 0
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#8",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 145.5,
+            "tsWallMs": 1795659387211
+          },
+          "predecessor": "SR-FAIL-20261126T021626Z-r01-fd2124#app#7",
+          "prov": {
+            "file": "state-commits.jsonl",
+            "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+            "line": 1,
+            "lineSha256": "1c8e9dbb7aa378d623aab94b32300f4e08cf01bc40ce9be21ed4294a70758902",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "state-commits"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 8,
+          "source": "app",
+          "stage": 6,
+          "type": "state.commit"
+        },
+        {
+          "fields": {
+            "commitSeq": 1,
+            "decision": null,
+            "itemIds": [
+              "kiroween-2026",
+              "kiroween-rules",
+              "kiroween-gallery"
+            ],
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": "kiroween",
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#9",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 145.79999999701977,
+            "tsWallMs": 1795659387211
+          },
+          "predecessor": "SR-FAIL-20261126T021626Z-r01-fd2124#app#8",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 9,
+            "lineSha256": "824e75db07252bb6b5807dbaad498257e742f4962f97081816afadf9e5cab6a3",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 9,
+          "source": "app",
+          "stage": 7,
+          "type": "dom.updated"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": 200,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#10",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": "rel-2",
+            "tsPerfMs": 197.29999999701977,
+            "tsWallMs": 1795659387263
+          },
+          "predecessor": "SR-FAIL-20261126T021626Z-r01-fd2124#app#2",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 10,
+            "lineSha256": "c9b081c27ef1bd9fc24e8b437ab8a4b8cf5180d77fd88f2dc238cf1bc6c10df7",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": "rel-2",
+          "requestId": "rq-1",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 10,
+          "source": "app",
+          "stage": 4,
+          "type": "response.processed"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": "accepted",
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": 2,
+            "mutated": null,
+            "reason": "guard-off",
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#11",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": "rel-2",
+            "tsPerfMs": 197.5,
+            "tsWallMs": 1795659387263
+          },
+          "predecessor": "SR-FAIL-20261126T021626Z-r01-fd2124#app#10",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 11,
+            "lineSha256": "699308aff2087267b951857c5107efc37a360cde0163615e22ac6c281ae49d08",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": "rel-2",
+          "requestId": "rq-1",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 11,
+          "source": "app",
+          "stage": 5,
+          "type": "decision"
+        },
+        {
+          "fields": {
+            "commitSeq": 2,
+            "decision": null,
+            "itemIds": null,
+            "kind": "accepted",
+            "latestIssuedSeq": 2,
+            "mutated": true,
+            "reason": "guard-off",
+            "stateAfter": {
+              "issueSeq": 1,
+              "itemIds": [
+                "kiro-ide",
+                "kiro-cli",
+                "kiro-docs"
+              ],
+              "requestId": "rq-1",
+              "term": "kiro",
+              "version": 2
+            },
+            "stateBefore": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            },
+            "status": null,
+            "term": "kiro",
+            "versionAfter": 2,
+            "versionBefore": 1
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#12",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": "rel-2",
+            "tsPerfMs": 197.59999999403954,
+            "tsWallMs": 1795659387263
+          },
+          "predecessor": "SR-FAIL-20261126T021626Z-r01-fd2124#app#11",
+          "prov": {
+            "file": "state-commits.jsonl",
+            "fileSha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+            "line": 2,
+            "lineSha256": "6c5ea0f090387e5aa32ee378283f3394fe919f489e5aa2d1d764da53c32aa227",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "state-commits"
+          },
+          "releaseId": "rel-2",
+          "requestId": "rq-1",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 12,
+          "source": "app",
+          "stage": 6,
+          "type": "state.commit"
+        },
+        {
+          "fields": {
+            "commitSeq": 2,
+            "decision": null,
+            "itemIds": [
+              "kiro-ide",
+              "kiro-cli",
+              "kiro-docs"
+            ],
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": "kiro",
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-FAIL-20261126T021626Z-r01-fd2124#app#13",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": "rel-2",
+            "tsPerfMs": 197.79999999701977,
+            "tsWallMs": 1795659387263
+          },
+          "predecessor": "SR-FAIL-20261126T021626Z-r01-fd2124#app#12",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "line": 13,
+            "lineSha256": "c436d02a7d982a168ba29d695f346387faaa8c236579e67d70e2f8835e717285",
+            "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+            "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+            "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+            "source": "app"
+          },
+          "releaseId": "rel-2",
+          "requestId": "rq-1",
+          "runId": "SR-FAIL-20261126T021626Z-r01-fd2124",
+          "seq": 13,
+          "source": "app",
+          "stage": 7,
+          "type": "dom.updated"
+        }
+      ],
+      "profile": "FAIL",
+      "role": "FAIL",
+      "runId": "SR-FAIL-20261126T021626Z-r01-fd2124"
+    },
+    {
+      "events": [
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#1",
+          "issueSeq": null,
+          "label": null,
+          "logicalRequest": null,
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 12.5,
+            "tsWallMs": 1795659384820
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "line": 1,
+            "lineSha256": "93e7d2a89d821e2ae7bb01f21bde7cab9e4bfcc75089ec7ff29a7aa03122e2c8",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": null,
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 1,
+          "source": "app",
+          "stage": null,
+          "type": "app.ready"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": "kiro",
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#2",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 83.29999999701977,
+            "tsWallMs": 1795659384891
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "line": 2,
+            "lineSha256": "84962aa009164129c5ee91308cf4a6abe066302082375f0b2d8638bb8a2cdfdd",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-1",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 2,
+          "source": "app",
+          "stage": 1,
+          "type": "request.issued"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": "kiroween",
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#3",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 131.29999999701977,
+            "tsWallMs": 1795659384939
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "line": 3,
+            "lineSha256": "428253e269c9e8677bb6d6ea449a3d87e1954218d9f4a58a192fb6591641ed65",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-2",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 3,
+          "source": "app",
+          "stage": 1,
+          "type": "request.issued"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#4",
+          "issueSeq": null,
+          "label": "S",
+          "logicalRequest": "secondary",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 131.79999999701977,
+            "tsWallMs": 1795659384939
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "line": 4,
+            "lineSha256": "4f3f32b2b23db788230510ac09dcf06c2d7df7a92859b872ee68c5d0c7562a79",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-s1",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 4,
+          "source": "app",
+          "stage": 1,
+          "type": "secondary.issued"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": 200,
+            "term": null,
+            "versionAfter": 0,
+            "versionBefore": 0
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#5",
+          "issueSeq": null,
+          "label": "S",
+          "logicalRequest": "secondary",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 143.70000000298023,
+            "tsWallMs": 1795659384951
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "line": 5,
+            "lineSha256": "68d6441cc8409c4ecd94067e8ab47869de257c2f28238b9ae8590969adf8935e",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-s1",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 5,
+          "source": "app",
+          "stage": 4,
+          "type": "secondary.processed"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": 200,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#6",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 157,
+            "tsWallMs": 1795659384964
+          },
+          "predecessor": "SR-PASS-20261126T021624Z-r01-cca831#app#3",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "line": 6,
+            "lineSha256": "9ef32db29c1d549e944097c776be12e0b3fce7fe4e021204c0a76a36ba9cab43",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "app"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 6,
+          "source": "app",
+          "stage": 4,
+          "type": "response.processed"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": "accepted",
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": 2,
+            "mutated": null,
+            "reason": "current",
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#7",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 157.09999999403954,
+            "tsWallMs": 1795659384964
+          },
+          "predecessor": "SR-PASS-20261126T021624Z-r01-cca831#app#6",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "line": 7,
+            "lineSha256": "8e2c6e01a7013f6af2bde21757a3a2c9570b47038a24680a52a5a809ea046245",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "app"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 7,
+          "source": "app",
+          "stage": 5,
+          "type": "decision"
+        },
+        {
+          "fields": {
+            "commitSeq": 1,
+            "decision": null,
+            "itemIds": null,
+            "kind": "accepted",
+            "latestIssuedSeq": 2,
+            "mutated": true,
+            "reason": "current",
+            "stateAfter": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            },
+            "stateBefore": {
+              "issueSeq": null,
+              "itemIds": [],
+              "requestId": null,
+              "term": null,
+              "version": 0
+            },
+            "status": null,
+            "term": "kiroween",
+            "versionAfter": 1,
+            "versionBefore": 0
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#8",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 157.29999999701977,
+            "tsWallMs": 1795659384965
+          },
+          "predecessor": "SR-PASS-20261126T021624Z-r01-cca831#app#7",
+          "prov": {
+            "file": "state-commits.jsonl",
+            "fileSha256": "7d754d02faff2a587470672d8c20e8bf6ddd415ff3d118ae068c6f0128573a95",
+            "line": 1,
+            "lineSha256": "c6522d7f211826afafb15f41ff702eee1ff129446d6dbe674149c51daf8a9d48",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "state-commits"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 8,
+          "source": "app",
+          "stage": 6,
+          "type": "state.commit"
+        },
+        {
+          "fields": {
+            "commitSeq": 1,
+            "decision": null,
+            "itemIds": [
+              "kiroween-2026",
+              "kiroween-rules",
+              "kiroween-gallery"
+            ],
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": "kiroween",
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#9",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 157.3999999910593,
+            "tsWallMs": 1795659384965
+          },
+          "predecessor": "SR-PASS-20261126T021624Z-r01-cca831#app#8",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "line": 9,
+            "lineSha256": "356a81b90cb9ee2f0f26c7ed58afa75097847b288edad6cefb8d5b219024da5f",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "app"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 9,
+          "source": "app",
+          "stage": 7,
+          "type": "dom.updated"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": 200,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#10",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": "rel-2",
+            "tsPerfMs": 196.09999999403954,
+            "tsWallMs": 1795659385003
+          },
+          "predecessor": "SR-PASS-20261126T021624Z-r01-cca831#app#2",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "line": 10,
+            "lineSha256": "77790d1c17956d3161570dce7dfedc4460ce9d4fadcaea56125e526cc69eacd0",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "app"
+          },
+          "releaseId": "rel-2",
+          "requestId": "rq-1",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 10,
+          "source": "app",
+          "stage": 4,
+          "type": "response.processed"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": "rejected",
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": 2,
+            "mutated": null,
+            "reason": "obsolete",
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#11",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": "rel-2",
+            "tsPerfMs": 196.20000000298023,
+            "tsWallMs": 1795659385004
+          },
+          "predecessor": "SR-PASS-20261126T021624Z-r01-cca831#app#10",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "line": 11,
+            "lineSha256": "bf6ab88a626eb842c2405ed609c68446bf2b4451eedf2e155c07649275bb011b",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "app"
+          },
+          "releaseId": "rel-2",
+          "requestId": "rq-1",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 11,
+          "source": "app",
+          "stage": 5,
+          "type": "decision"
+        },
+        {
+          "fields": {
+            "commitSeq": 2,
+            "decision": null,
+            "itemIds": null,
+            "kind": "rejected",
+            "latestIssuedSeq": 2,
+            "mutated": false,
+            "reason": "obsolete",
+            "stateAfter": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            },
+            "stateBefore": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            },
+            "status": null,
+            "term": "kiro",
+            "versionAfter": 1,
+            "versionBefore": 1
+          },
+          "id": "SR-PASS-20261126T021624Z-r01-cca831#app#12",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": "rel-2",
+            "tsPerfMs": 196.29999999701977,
+            "tsWallMs": 1795659385004
+          },
+          "predecessor": "SR-PASS-20261126T021624Z-r01-cca831#app#11",
+          "prov": {
+            "file": "state-commits.jsonl",
+            "fileSha256": "7d754d02faff2a587470672d8c20e8bf6ddd415ff3d118ae068c6f0128573a95",
+            "line": 2,
+            "lineSha256": "11e0c22d400d984eaecc43cf5770af53856d0defe99c8b9d98e293feb3541b65",
+            "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+            "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+            "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+            "source": "state-commits"
+          },
+          "releaseId": "rel-2",
+          "requestId": "rq-1",
+          "runId": "SR-PASS-20261126T021624Z-r01-cca831",
+          "seq": 12,
+          "source": "app",
+          "stage": 6,
+          "type": "state.commit"
+        }
+      ],
+      "profile": "PASS",
+      "role": "PASS",
+      "runId": "SR-PASS-20261126T021624Z-r01-cca831"
+    },
+    {
+      "events": [
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#1",
+          "issueSeq": null,
+          "label": null,
+          "logicalRequest": null,
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 13.100000008940697,
+            "tsWallMs": 1795659389403
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "line": 1,
+            "lineSha256": "20de02d0998803f98dadfa5c83be291929a1bc963b0ac1c7e4a851e22db0a5eb",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": null,
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 1,
+          "source": "app",
+          "stage": null,
+          "type": "app.ready"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": "kiro",
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#2",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 89.70000000298023,
+            "tsWallMs": 1795659389479
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "line": 2,
+            "lineSha256": "0f05648fd9d0c7d86269265b255ea377e76321595b59b1bc1c69f3ba03343ce2",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-1",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 2,
+          "source": "app",
+          "stage": 1,
+          "type": "request.issued"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": "kiroween",
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#3",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 148.70000000298023,
+            "tsWallMs": 1795659389538
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "line": 3,
+            "lineSha256": "ebb514356c1fb8ff8ea4f3078cd55f744ada86ee447b54477966913b9d531fcb",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-2",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 3,
+          "source": "app",
+          "stage": 1,
+          "type": "request.issued"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#4",
+          "issueSeq": null,
+          "label": "S",
+          "logicalRequest": "secondary",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 149.30000001192093,
+            "tsWallMs": 1795659389539
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "line": 4,
+            "lineSha256": "37c55ed558d068e67548c41a230a074c1448e7326d0975de24a1f11bdb9b2632",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-s1",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 4,
+          "source": "app",
+          "stage": 1,
+          "type": "secondary.issued"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": 429,
+            "term": null,
+            "versionAfter": 0,
+            "versionBefore": 0
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#5",
+          "issueSeq": null,
+          "label": "S",
+          "logicalRequest": "secondary",
+          "noise": {
+            "releaseId": null,
+            "tsPerfMs": 161.40000000596046,
+            "tsWallMs": 1795659389551
+          },
+          "predecessor": null,
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "line": 5,
+            "lineSha256": "f479cb6ccd944388e46557d78eef920eb4c194f13443553545f0ae29aaab5c30",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "app"
+          },
+          "releaseId": null,
+          "requestId": "rq-s1",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 5,
+          "source": "app",
+          "stage": 4,
+          "type": "secondary.processed"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": 200,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#6",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 176.6000000089407,
+            "tsWallMs": 1795659389566
+          },
+          "predecessor": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#3",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "line": 6,
+            "lineSha256": "58bb10e7276762438b821c0212a56a730ad03677b9315ca6efb3f29f6db4f511",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "app"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 6,
+          "source": "app",
+          "stage": 4,
+          "type": "response.processed"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": "accepted",
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": 2,
+            "mutated": null,
+            "reason": "current",
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#7",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 176.70000000298023,
+            "tsWallMs": 1795659389566
+          },
+          "predecessor": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#6",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "line": 7,
+            "lineSha256": "4d9f1ae103fdf93904a35d6382e156cb5da239d4329629511d2007192d2eb317",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "app"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 7,
+          "source": "app",
+          "stage": 5,
+          "type": "decision"
+        },
+        {
+          "fields": {
+            "commitSeq": 1,
+            "decision": null,
+            "itemIds": null,
+            "kind": "accepted",
+            "latestIssuedSeq": 2,
+            "mutated": true,
+            "reason": "current",
+            "stateAfter": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            },
+            "stateBefore": {
+              "issueSeq": null,
+              "itemIds": [],
+              "requestId": null,
+              "term": null,
+              "version": 0
+            },
+            "status": null,
+            "term": "kiroween",
+            "versionAfter": 1,
+            "versionBefore": 0
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#8",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 176.90000000596046,
+            "tsWallMs": 1795659389567
+          },
+          "predecessor": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#7",
+          "prov": {
+            "file": "state-commits.jsonl",
+            "fileSha256": "8327e3a1eb6c9f50e868f037c4f3b72f2d71194c454d8ed7f9aabeac79a88380",
+            "line": 1,
+            "lineSha256": "11d441ff0fb4740b9eb77ed0ea3185ddca126cfb0ce44eff945c12144199e5a7",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "state-commits"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 8,
+          "source": "app",
+          "stage": 6,
+          "type": "state.commit"
+        },
+        {
+          "fields": {
+            "commitSeq": 1,
+            "decision": null,
+            "itemIds": [
+              "kiroween-2026",
+              "kiroween-rules",
+              "kiroween-gallery"
+            ],
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": "kiroween",
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#9",
+          "issueSeq": 2,
+          "label": "B",
+          "logicalRequest": "2:kiroween",
+          "noise": {
+            "releaseId": "rel-1",
+            "tsPerfMs": 177.1000000089407,
+            "tsWallMs": 1795659389567
+          },
+          "predecessor": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#8",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "line": 9,
+            "lineSha256": "90e5b98dccdc4ee35f0cdde2983bed7cddcfa5fd31cbe36b4e76a3815054ac13",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "app"
+          },
+          "releaseId": "rel-1",
+          "requestId": "rq-2",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 9,
+          "source": "app",
+          "stage": 7,
+          "type": "dom.updated"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": null,
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": null,
+            "mutated": null,
+            "reason": null,
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": 200,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#10",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": "rel-2",
+            "tsPerfMs": 229.70000000298023,
+            "tsWallMs": 1795659389619
+          },
+          "predecessor": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#2",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "line": 10,
+            "lineSha256": "492b1f62c97ae6e8a322682827ce40250788e16ce12b6eafa20d111918a50796",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "app"
+          },
+          "releaseId": "rel-2",
+          "requestId": "rq-1",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 10,
+          "source": "app",
+          "stage": 4,
+          "type": "response.processed"
+        },
+        {
+          "fields": {
+            "commitSeq": null,
+            "decision": "rejected",
+            "itemIds": null,
+            "kind": null,
+            "latestIssuedSeq": 2,
+            "mutated": null,
+            "reason": "obsolete",
+            "stateAfter": null,
+            "stateBefore": null,
+            "status": null,
+            "term": null,
+            "versionAfter": null,
+            "versionBefore": null
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#11",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": "rel-2",
+            "tsPerfMs": 229.80000001192093,
+            "tsWallMs": 1795659389619
+          },
+          "predecessor": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#10",
+          "prov": {
+            "file": "app-events.jsonl",
+            "fileSha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "line": 11,
+            "lineSha256": "3ad24df9246f20440368b9fbc44cd5ca5170a6e9d248b5e008145944bac210e0",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "app"
+          },
+          "releaseId": "rel-2",
+          "requestId": "rq-1",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 11,
+          "source": "app",
+          "stage": 5,
+          "type": "decision"
+        },
+        {
+          "fields": {
+            "commitSeq": 2,
+            "decision": null,
+            "itemIds": null,
+            "kind": "rejected",
+            "latestIssuedSeq": 2,
+            "mutated": false,
+            "reason": "obsolete",
+            "stateAfter": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            },
+            "stateBefore": {
+              "issueSeq": 2,
+              "itemIds": [
+                "kiroween-2026",
+                "kiroween-rules",
+                "kiroween-gallery"
+              ],
+              "requestId": "rq-2",
+              "term": "kiroween",
+              "version": 1
+            },
+            "status": null,
+            "term": "kiro",
+            "versionAfter": 1,
+            "versionBefore": 1
+          },
+          "id": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#12",
+          "issueSeq": 1,
+          "label": "A",
+          "logicalRequest": "1:kiro",
+          "noise": {
+            "releaseId": "rel-2",
+            "tsPerfMs": 229.80000001192093,
+            "tsWallMs": 1795659389620
+          },
+          "predecessor": "SR-CONTROL-20261126T021629Z-r01-c7ee03#app#11",
+          "prov": {
+            "file": "state-commits.jsonl",
+            "fileSha256": "8327e3a1eb6c9f50e868f037c4f3b72f2d71194c454d8ed7f9aabeac79a88380",
+            "line": 2,
+            "lineSha256": "b9ab1a44f65b41838907d742b3450c3d1781f0ae8cddb1339ff8ef11092393b3",
+            "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+            "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+            "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+            "source": "state-commits"
+          },
+          "releaseId": "rel-2",
+          "requestId": "rq-1",
+          "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03",
+          "seq": 12,
+          "source": "app",
+          "stage": 6,
+          "type": "state.commit"
+        }
+      ],
+      "profile": "CONTROL",
+      "role": "CONTROL",
+      "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03"
+    }
+  ],
+  "schema": "pd.case/1",
+  "source": {
+    "batch": "B-20261126T021609Z-fd4b15",
+    "note": "Raw G1 files are not copied here: they are referenced by run id, file, line and SHA-256. They were read in place and verified through the sealed manifests at generation time.",
+    "repetition": 1,
+    "runs": [
+      {
+        "files": [
+          {
+            "path": "app-events.jsonl",
+            "sha256": "f30a08c950758b8d4d6a2a56c408b371bd062d26a0bda4ef0ac713ba4796ef25",
+            "size": 5250
+          },
+          {
+            "path": "state-commits.jsonl",
+            "sha256": "cd47b2674d05221c3c8ac1a5920fd68fc7d3c688f797aa5ff50232ad912c5965",
+            "size": 1424
+          },
+          {
+            "path": "server-events.jsonl",
+            "sha256": "5e3e6fa0445ba42169d2d7c07a194db4fb063d085d5152031a7d8b785611e5be",
+            "size": 2700
+          },
+          {
+            "path": "network.jsonl",
+            "sha256": "780d95aa7c739cc4b260daa5aeb5cbbc32cf146ddad25ec2f74877d325a654c8",
+            "size": 5243
+          },
+          {
+            "path": "harness-events.jsonl",
+            "sha256": "34f1df9ca4f2bb766d021633ee4026c92e5159ddb42df67653386974e87467e0",
+            "size": 8090
+          }
+        ],
+        "finalState": {
+          "path": "dom/final-state.json",
+          "sha256": "035985ac733d86b98369264fe905fe6fa70ca35da0adcc61117b81dfed5eba10"
+        },
+        "manifestSha256": "e2fa2bdfffed4363e12f9e0493191cc57bb8fe25942044db2886636acb067ed5",
+        "receiptSha256": "ee469348dfbf2a208aa14224288e79ad8c1718cc0df6b98fe1bc66d75527cbaa",
+        "role": "FAIL",
+        "runId": "SR-FAIL-20261126T021626Z-r01-fd2124"
+      },
+      {
+        "files": [
+          {
+            "path": "app-events.jsonl",
+            "sha256": "003dd41eccd8b35a78e91740e71e8ad48a24b1c928e9cd66a23212d21498311d",
+            "size": 4785
+          },
+          {
+            "path": "state-commits.jsonl",
+            "sha256": "7d754d02faff2a587470672d8c20e8bf6ddd415ff3d118ae068c6f0128573a95",
+            "size": 1455
+          },
+          {
+            "path": "server-events.jsonl",
+            "sha256": "77dff4895b237d37a0bbf962dd53b94946d09a7ffd93c44b9b624c394d5bfa63",
+            "size": 2700
+          },
+          {
+            "path": "network.jsonl",
+            "sha256": "db43c05561f5c4c11d1861c66b1598346b05b5d3cb1f5fbb88dcd27c002842c4",
+            "size": 5243
+          },
+          {
+            "path": "harness-events.jsonl",
+            "sha256": "3320366fd4b96691d1cf2e62e7fca6465d1904e937d4b9510907b5afeb770e66",
+            "size": 8110
+          }
+        ],
+        "finalState": {
+          "path": "dom/final-state.json",
+          "sha256": "267eceeaaf9228f0f15f52e2b768e215a3bb452cc3222f69fa54ad1a36370400"
+        },
+        "manifestSha256": "9a147f1c9ec8a2c35ceece1f5a81dd1f5dc0c067a874dc4e0138089e93d60197",
+        "receiptSha256": "a76aaa56734d94ecabec8ae01eb6d26ff07649e28940283199719b87f56226a9",
+        "role": "PASS",
+        "runId": "SR-PASS-20261126T021624Z-r01-cca831"
+      },
+      {
+        "files": [
+          {
+            "path": "app-events.jsonl",
+            "sha256": "637118f93f160d38f932cbf33132fb7a6bea12480bb8e398e5622b96603b545e",
+            "size": 4852
+          },
+          {
+            "path": "state-commits.jsonl",
+            "sha256": "8327e3a1eb6c9f50e868f037c4f3b72f2d71194c454d8ed7f9aabeac79a88380",
+            "size": 1461
+          },
+          {
+            "path": "server-events.jsonl",
+            "sha256": "0d5714079ca975ce0144885e15c9d1321a1652372c517d2bf2c7677a598b2c61",
+            "size": 2724
+          },
+          {
+            "path": "network.jsonl",
+            "sha256": "159de6286a2cb68614e8b8717601853de0a8bd0d072d437a2bebaa634948e8cc",
+            "size": 5288
+          },
+          {
+            "path": "harness-events.jsonl",
+            "sha256": "882cc026405de75f36be1a414d85d565b3e1114cae76576de46557eded220d7a",
+            "size": 8158
+          }
+        ],
+        "finalState": {
+          "path": "dom/final-state.json",
+          "sha256": "41b246e6f2ec13469b208cd61b863b536efc023746e9c8396b4320a18f3ffbb9"
+        },
+        "manifestSha256": "d6ffe2ac7dc1c04e71906e7b80675292286ee63e26170e73d07c001265a4ba46",
+        "receiptSha256": "98634af3c6b56cee29821910246274fe892ec408c96e1c99b245a3cd3ae70efa",
+        "role": "CONTROL",
+        "runId": "SR-CONTROL-20261126T021629Z-r01-c7ee03"
+      }
+    ]
+  },
+  "title": "SearchRace · B-20261126T021609Z-fd4b15 · repetición 1",
+  "verification": {
+    "checks": [
+      {
+        "detail": "the document has the pd.analysis/1 shape",
+        "id": "structure",
+        "ok": true
+      },
+      {
+        "detail": "run specs must have unique, safe identifiers",
+        "id": "specs",
+        "ok": true
+      },
+      {
+        "detail": "recomputed a4b8ac640a3b64aa0d79dfed5d4faf9f06cad6cc5531c73d0f7928e7bc2b15a6 vs recorded a4b8ac640a3b64aa0d79dfed5d4faf9f06cad6cc5531c73d0f7928e7bc2b15a6",
+        "id": "result-hash",
+        "ok": true
+      },
+      {
+        "detail": "requested [SR-CONTROL-20261126T021629Z-r01-c7ee03, SR-FAIL-20261126T021626Z-r01-fd2124, SR-PASS-20261126T021624Z-r01-cca831], inputs [SR-CONTROL-20261126T021629Z-r01-c7ee03, SR-FAIL-20261126T021626Z-r01-fd2124, SR-PASS-20261126T021624Z-r01-cca831]",
+        "id": "complete-inputs",
+        "ok": true
+      },
+      {
+        "detail": "requested [SR-CONTROL-20261126T021629Z-r01-c7ee03, SR-FAIL-20261126T021626Z-r01-fd2124, SR-PASS-20261126T021624Z-r01-cca831], runs [SR-CONTROL-20261126T021629Z-r01-c7ee03, SR-FAIL-20261126T021626Z-r01-fd2124, SR-PASS-20261126T021624Z-r01-cca831]",
+        "id": "complete-runs",
+        "ok": true
+      },
+      {
+        "detail": "files, receipt and manifest agree",
+        "id": "input:SR-FAIL-20261126T021626Z-r01-fd2124",
+        "ok": true
+      },
+      {
+        "detail": "files, receipt and manifest agree",
+        "id": "input:SR-PASS-20261126T021624Z-r01-cca831",
+        "ok": true
+      },
+      {
+        "detail": "files, receipt and manifest agree",
+        "id": "input:SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "ok": true
+      },
+      {
+        "detail": "no error issues",
+        "id": "analyzed-consistent",
+        "ok": true
+      },
+      {
+        "detail": "the raw evidence meets the SearchRace minimum",
+        "id": "sufficient:SR-FAIL-20261126T021626Z-r01-fd2124",
+        "ok": true
+      },
+      {
+        "detail": "the raw evidence meets the SearchRace minimum",
+        "id": "sufficient:SR-PASS-20261126T021624Z-r01-cca831",
+        "ok": true
+      },
+      {
+        "detail": "the raw evidence meets the SearchRace minimum",
+        "id": "sufficient:SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "ok": true
+      },
+      {
+        "detail": "3 comparison(s) expected",
+        "id": "expected-comparisons",
+        "ok": true
+      },
+      {
+        "detail": "expected [[\"SR-FAIL-20261126T021626Z-r01-fd2124\",\"SR-PASS-20261126T021624Z-r01-cca831\"],[\"SR-FAIL-20261126T021626Z-r01-fd2124\",\"SR-CONTROL-20261126T021629Z-r01-c7ee03\"],[\"SR-PASS-20261126T021624Z-r01-cca831\",\"SR-CONTROL-20261126T021629Z-r01-c7ee03\"]], result [[\"SR-FAIL-20261126T021626Z-r01-fd2124\",\"SR-PASS-20261126T021624Z-r01-cca831\"],[\"SR-FAIL-20261126T021626Z-r01-fd2124\",\"SR-CONTROL-20261126T021629Z-r01-c7ee03\"],[\"SR-PASS-20261126T021624Z-r01-cca831\",\"SR-CONTROL-20261126T021629Z-r01-c7ee03\"]]",
+        "id": "complete-comparisons",
+        "ok": true
+      },
+      {
+        "detail": "expected keys [SR-CONTROL-20261126T021629Z-r01-c7ee03, SR-FAIL-20261126T021626Z-r01-fd2124, SR-PASS-20261126T021624Z-r01-cca831], result [SR-CONTROL-20261126T021629Z-r01-c7ee03, SR-FAIL-20261126T021626Z-r01-fd2124, SR-PASS-20261126T021624Z-r01-cca831]",
+        "id": "complete-transitions",
+        "ok": true
+      },
+      {
+        "detail": "1 violation(s) of 2 mutating commit(s), fields and references match the raw events",
+        "id": "inv1:SR-FAIL-20261126T021626Z-r01-fd2124",
+        "ok": true
+      },
+      {
+        "detail": "recomputed 12, result 12",
+        "id": "first-incorrect:SR-FAIL-20261126T021626Z-r01-fd2124",
+        "ok": true
+      },
+      {
+        "detail": "raw application events 13, result 13",
+        "id": "run-summary:SR-FAIL-20261126T021626Z-r01-fd2124",
+        "ok": true
+      },
+      {
+        "detail": "0 violation(s) of 1 mutating commit(s), fields and references match the raw events",
+        "id": "inv1:SR-PASS-20261126T021624Z-r01-cca831",
+        "ok": true
+      },
+      {
+        "detail": "recomputed null, result null",
+        "id": "first-incorrect:SR-PASS-20261126T021624Z-r01-cca831",
+        "ok": true
+      },
+      {
+        "detail": "raw application events 12, result 12",
+        "id": "run-summary:SR-PASS-20261126T021624Z-r01-cca831",
+        "ok": true
+      },
+      {
+        "detail": "0 violation(s) of 1 mutating commit(s), fields and references match the raw events",
+        "id": "inv1:SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "ok": true
+      },
+      {
+        "detail": "recomputed null, result null",
+        "id": "first-incorrect:SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "ok": true
+      },
+      {
+        "detail": "raw application events 12, result 12",
+        "id": "run-summary:SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "ok": true
+      },
+      {
+        "detail": "recomputed 1:kiro accepted vs rejected",
+        "id": "divergence:SR-FAIL-20261126T021626Z-r01-fd2124~SR-PASS-20261126T021624Z-r01-cca831",
+        "ok": true
+      },
+      {
+        "detail": "recomputed 1:kiro accepted vs rejected",
+        "id": "divergence:SR-FAIL-20261126T021626Z-r01-fd2124~SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "ok": true
+      },
+      {
+        "detail": "recomputed: no divergent decision",
+        "id": "divergence:SR-PASS-20261126T021624Z-r01-cca831~SR-CONTROL-20261126T021629Z-r01-c7ee03",
+        "ok": true
+      },
+      {
+        "detail": "18 references resolved",
+        "id": "provenance",
+        "ok": true
+      }
+    ],
+    "comparisons": [
+      [
+        "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "SR-PASS-20261126T021624Z-r01-cca831"
+      ],
+      [
+        "SR-FAIL-20261126T021626Z-r01-fd2124",
+        "SR-CONTROL-20261126T021629Z-r01-c7ee03"
+      ],
+      [
+        "SR-PASS-20261126T021624Z-r01-cca831",
+        "SR-CONTROL-20261126T021629Z-r01-c7ee03"
+      ]
+    ],
+    "discrepancies": [],
+    "moment": "generation",
+    "ok": true,
+    "performedBy": "evidence-core verifyResult (independent verifier of G2)"
+  }
+}

@@ -1,0 +1,52 @@
+name: ci-pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.1'
+      - name: Install root (Playwright runner)
+        run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Build engine and builder packages (the web app type-checks against them)
+        run: |
+          (cd packages/evidence-core && npm ci && npm run build)
+          (cd packages/investigation-case-builder && npm ci && npm run build)
+      - name: Install web app
+        working-directory: apps/phantom-web
+        run: npm ci
+      - name: Build (type check + production build)
+        working-directory: apps/phantom-web
+        run: npm run build
+      - name: Unit tests
+        working-directory: apps/phantom-web
+        run: npx vitest run
+      - name: End-to-end tests (Chromium)
+        working-directory: apps/phantom-web
+        run: npx playwright test -c playwright.config.ts
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/phantom-web/dist
+  deploy:
+    needs: build-test
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,33 @@
+{
+  "cases": [
+    {
+      "batch": "B-20261126T021609Z-fd4b15",
+      "bytes": 187447,
+      "caseId": "B-20261126T021609Z-fd4b15.r1",
+      "file": "B-20261126T021609Z-fd4b15.r1.case.json",
+      "repetition": 1,
+      "sha256": "5977b6b77507e4ad488f13ca715fe3827a583804c004c32bcb2dce9bb839aa06",
+      "title": "SearchRace · B-20261126T021609Z-fd4b15 · repetición 1"
+    },
+    {
+      "batch": "B-20261126T021859Z-cc8dfd",
+      "bytes": 187480,
+      "caseId": "B-20261126T021859Z-cc8dfd.r1",
+      "file": "B-20261126T021859Z-cc8dfd.r1.case.json",
+      "repetition": 1,
+      "sha256": "df02ae0fb41d14f61a939478857cea51b7da6eade3e3d49e8acb0235ded828d1",
+      "title": "SearchRace · B-20261126T021859Z-cc8dfd · repetición 1"
+    },
+    {
+      "batch": "B-20261126T022006Z-5fbf17",
+      "bytes": 187429,
+      "caseId": "B-20261126T022006Z-5fbf17.r1",
+      "file": "B-20261126T022006Z-5fbf17.r1.case.json",
+      "repetition": 1,
+      "sha256": "c268851c260fd1f9ab70bcd7c139b8692b9214cec127e963fac516475a460162",
+      "title": "SearchRace · B-20261126T022006Z-5fbf17 · repetición 1"
+    }
+  ],
+  "note": "SHA-256 of each case file as written. Integrity only; not a signature.",
+  "schema": "pd.case-index/1"
+}

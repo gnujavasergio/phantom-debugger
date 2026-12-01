@@ -1,0 +1,29 @@
+{
+  "name": "@phantom-debugger/phantom-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "G3 investigation UI: Time Rift, Ghost DOM Diff, Evidence Board Lite over verified case files.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit -p tsconfig.json && vite build",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "test": "vitest run",
+    "test:e2e": "playwright test -c playwright.config.ts"
+  },
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "dependencies": {
+    "vue": "3.5.46"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@vitejs/plugin-vue": "6.0.11",
+    "typescript": "5.9.3",
+    "vite": "8.4.0",
+    "vitest": "5.1.2",
+    "vue-tsc": "3.3.14"
+  }
+}

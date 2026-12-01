@@ -1,0 +1,21 @@
+{
+  "name": "@phantom-debugger/investigation-case-builder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "G3 Node adapter: builds verified, versioned case files for the investigation UI from G1 evidence using the G2 engine.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
